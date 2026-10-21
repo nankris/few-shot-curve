@@ -1,0 +1,1 @@
+[c125] gpu-l4-s-kkb-ass1a1-9utr7zj9m4cz | Hardware: L4 | Shape: Standard | Variant: GPU | Status: IDLE

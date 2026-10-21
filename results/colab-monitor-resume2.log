@@ -1,0 +1,26 @@
+Rows: 171
+Last: {"k": 0, "draw": -1, "item": 170, "test_index": 7031, "truth": 3, "prediction": 0, "correct": 0, "label_logprobs": [-0.16762076318264008, -2.6676206588745117, -4.167620658874512, -2.6676206588745117], "prompt_tokens": 104, "prefix_tokens": 41, "seconds": 0.042267560958862305, "device": "cuda"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading model
+
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 311/311 [00:00<00:00, 4662.27it/s]
+Loaded in 8.003840208053589
+10 new rows; k=0 draw=-1 item=9; 2.1s
+20 new rows; k=0 draw=-1 item=19; 2.6s
+30 new rows; k=0 draw=-1 item=29; 3.0s
+40 new rows; k=0 draw=-1 item=39; 3.4s
+50 new rows; k=0 draw=-1 item=49; 3.8s
+60 new rows; k=0 draw=-1 item=59; 4.3s
+70 new rows; k=0 draw=-1 item=69; 4.7s
+80 new rows; k=0 draw=-1 item=79; 5.1s
+90 new rows; k=0 draw=-1 item=89; 5.6s
+100 new rows; k=0 draw=-1 item=99; 6.0s
+110 new rows; k=0 draw=-1 item=109; 6.4s
+120 new rows; k=0 draw=-1 item=119; 6.9s
+130 new rows; k=0 draw=-1 item=129; 7.3s
+140 new rows; k=0 draw=-1 item=139; 7.7s
+150 new rows; k=0 draw=-1 item=149; 8.1s
+160 new rows; k=0 draw=-1 item=159; 8.6s
+170 new rows; k=0 draw=-1 item=169; 9.0s
+

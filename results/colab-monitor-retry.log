@@ -1,0 +1,12 @@
+Rows: 0
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading model
+
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5370.32it/s]
+Loaded in 9.264445543289185
+Traceback (most recent call last):
+  File "/content/c125/scripts/run.py", line 43, in <module>
+    prefix_ids=torch.tensor([allids[0][:prefix]],device=args.device)
+RuntimeError: Could not infer dtype of tokenizers.Encoding
+

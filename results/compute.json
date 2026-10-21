@@ -1,0 +1,22 @@
+{
+  "session": "c125",
+  "requested_gpu": "L4",
+  "ready_observed_utc": "2026-10-16T12:24:17.512616+00:00",
+  "cu_limit": 2,
+  "notes": "Allocation READY observed before bootstrap; account usage snapshots stored separately.",
+  "gpu": "NVIDIA L4",
+  "cu_used_observed": 0.43,
+  "initial_balance": 164.5,
+  "resume_balance": 164.11,
+  "final_balance": 164.07,
+  "prior_attempt_cu_observed": 0.39,
+  "resumed_attempt_cu_observed": 0.04,
+  "cu_measurement": "Observed account balance delta, to 0.01 CU precision; includes failed allocation. Snapshots show zero active assignments before/after.",
+  "session_stopped": true,
+  "final_usage_rate_per_hour": 0,
+  "final_active_assignments": 0,
+  "final_scoring_seconds": 145.34208393096924,
+  "final_predictions": 3900,
+  "final_scoring_mode": "Full prompt; no KV cache",
+  "completed_utc": "2026-10-16T13:05:49.323679+00:00"
+}

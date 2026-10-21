@@ -1,0 +1,9 @@
+{
+  "torch": "2.14.1+cpu",
+  "transformers": "5.19.0",
+  "datasets": "5.1.0",
+  "huggingface-hub": "1.33.0",
+  "tokenizers": "0.23.3",
+  "numpy": "2.5.4",
+  "matplotlib": "3.11.2"
+}

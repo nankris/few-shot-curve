@@ -1,0 +1,1645 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "dataset": "sh0416/ag_news",
+  "dataset_fingerprints": {
+    "train": "a66327726b886aaa",
+    "test": "b0ddfc22fc028b5b"
+  },
+  "test": [
+    {
+      "index": 6559,
+      "label": 0,
+      "text": "France #39;s American problem PARIS -- US diplomats here respond to Jacques Chirac #39;s continued Yankee-bashing following George W. Bush #39;s re-election by saying the French president is out of step with his people, who are not nearly that anti-American."
+    },
+    {
+      "index": 776,
+      "label": 3,
+      "text": "Bush administration shifts stance on the cause of warming NEW YORK In a striking shift in the way the Bush administration has portrayed the science of climate change, a new report to Congress focuses on federal research indicating that emissions of carbon dioxide and other heat-trapping gases are the only likely "
+    },
+    {
+      "index": 2881,
+      "label": 0,
+      "text": "Bombs kill 35 children in Iraq Three bombs exploded at a neighborhood celebration today in western Baghdad, killing 35 children and seven adults, officials said."
+    },
+    {
+      "index": 3159,
+      "label": 3,
+      "text": "Revamped Tungsten hangs on to data update PalmOne on Monday introduced a handheld computer that holds on to data even when the battery runs down, as part of a revamping of its mobile-device lineup."
+    },
+    {
+      "index": 3977,
+      "label": 2,
+      "text": "Attorney general is on target with aim at insurance industry ills State Attorney General Eliot Spitzer has embarked on another crusade against an industry whose wealth-fueled influence makes most politicians cower."
+    },
+    {
+      "index": 510,
+      "label": 3,
+      "text": "Vonage Calls on Linksys for VoIP (PC World) PC World - Linksys will provide broadband-to-phone adapters and, eventually, Wi-Fi equipment."
+    },
+    {
+      "index": 4830,
+      "label": 1,
+      "text": "Sluman shoots course-mark 62 Consistency was the key to Jeff Sluman #39;s record-breaking round on Thursday on the difficult Copperhead Course at the Westin Innisbrook Resort."
+    },
+    {
+      "index": 7402,
+      "label": 1,
+      "text": "Valencia accept Angulo ban Valencia say they do not plan to appeal against the seven-match ban given to midfielder Miguel Angel Angulo by UEFA for his behaviour during last week #39;s Champions League match against Werder Bremen."
+    },
+    {
+      "index": 4747,
+      "label": 1,
+      "text": "Kiwis heading for big win DANIEL VETTORI spun New Zealand to the brink of a crushing victory over Bangladesh in the second and final Test at the MA Aziz Stadium in Chittagong today."
+    },
+    {
+      "index": 6932,
+      "label": 1,
+      "text": "Nowitzki, Mavericks Snap Timberwolves #39; Streak Dirk Nowitzki scored 23 of his 34 points in the second half as the Dallas Mavericks snapped the Minnesota Timberwolves #39; five-game winning streak 97-87."
+    },
+    {
+      "index": 1225,
+      "label": 0,
+      "text": "Public warning over letter bombs The discovery of 10 letter bombs has prompted a police warning to the public to exercise caution. Bedfordshire Police said none of the improvised devices - containing lighter fluid - had ignited, despite the fact that some had been opened."
+    },
+    {
+      "index": 7463,
+      "label": 2,
+      "text": "National Business Briefs ALEXANDRIA, Va. - Google Inc. won a major legal victory yesterday when a federal judge ruled that its advertising policy does not violate federal trademark laws."
+    },
+    {
+      "index": 6251,
+      "label": 0,
+      "text": "Arafat #39;s nephew not ruling out poison as cause of death While Yasser Arafat #39;s nephew says toxicology tests on his uncle show no poisons were found in his system, Arafat #39;s nephew isn #39;t ruling that out as a cause of death."
+    },
+    {
+      "index": 2801,
+      "label": 3,
+      "text": "Web Founder Says Cooperation Needed (AP) AP - The inventor of the World Wide Web told a technology conference on Wednesday that making the Web more useful hinges on a familiar challenge: Getting the players behind the technology to agree on standards governing how computers communicate with one another."
+    },
+    {
+      "index": 4934,
+      "label": 2,
+      "text": "Automakers work on fuel cell vehicles General Motors (GM) and Chinese partner Shanghai Automotive Industry Corp (SAIC) on Saturday signed a joint development and commercialization agreement on hybrid and fuel cell "
+    },
+    {
+      "index": 7036,
+      "label": 3,
+      "text": "Mobile phone sales to beat fixed lines in 2004: report (AFP) AFP - Mobile phones are expected to generate more money this year than traditional fixed-line services for the first time due to surging demand in developing countries such as China, India and Russia, an annual industry report said."
+    },
+    {
+      "index": 77,
+      "label": 1,
+      "text": "Griffin to Anchor D-Line The Redskins expect huge things from 300-pound Cornelius Griffin, who was signed to aid the team's weakest unit - the defensive line."
+    },
+    {
+      "index": 3025,
+      "label": 2,
+      "text": "Putin the power broker Last Wednesday, at the stroke of noon, one of the most lucrative prizes in Russia #39;s oil industry went under the hammer. Russia #39;s Federal Property Fund, which controls sales of state assets, auctioned a 7.6 "
+    },
+    {
+      "index": 2391,
+      "label": 2,
+      "text": "Lehman May Settle Over Enron  NEW YORK, Sept. 23 -- Investment banking firm Lehman Brothers Holdings Inc. is nearing an agreement to pay approximately \\$200 million to settle a shareholder lawsuit over its work for bankrupt energy trader Enron Corp., sources familiar with the case said."
+    },
+    {
+      "index": 891,
+      "label": 1,
+      "text": "Bellhorn makes plenty of noise: Big Second baseman Mark Bellhorn stats, news issued the closing statement in the Red Sox stats, schedule #39; four-game sweep of the Detroit Tigers yesterday at Fenway Park."
+    },
+    {
+      "index": 4147,
+      "label": 0,
+      "text": "Anglican claims he was misquoted over attack on Archbishop of Canterbury (AFP) AFP - Anglican Dean of Sydney Phillip Jensen, whose reported attacks on the Archbishop of Canterbury and Prince Charles sparked a storm of protest last week, claims he never made the comments attributed to him by the media."
+    },
+    {
+      "index": 2227,
+      "label": 2,
+      "text": "Online advertising up 43pc in US NEW YORK - US internet ad revenue jumped to a record US\\$2.37 billion (\\$3.5 billion) in the second quarter, surpassing the highest levels of the dotcom era."
+    },
+    {
+      "index": 4330,
+      "label": 1,
+      "text": "Bulldogs, Gators Remember Last Miss. Game (AP) AP - Mississippi State is looking for another landmark win against Florida."
+    },
+    {
+      "index": 2896,
+      "label": 1,
+      "text": "MLB: Milwaukee 7, St. Louis 6 Scott Podsednik and Keith Ginter both had a homer and three RBI Thursday night to help Milwaukee edge St. Louis, 7-6. In his final start prior to the playoffs, St."
+    },
+    {
+      "index": 5437,
+      "label": 1,
+      "text": "BRDC waiting for a proposal The Formula 1 teams say that the British Grand Prix is saved but the owners of Silverstone, the British Racing Drivers #39; Club do not yet have a deal with Formula One Management."
+    },
+    {
+      "index": 5771,
+      "label": 2,
+      "text": "Deutsche Bank to Sell Scudder Business to Legg Mason Deutsche Bank AG of Germany plans to sell its New York, Philadelphia, Cincinnati and Chicago offices of Scudder Private Investment Counsel to Legg Mason Inc. for \\$55 million, plus payments of up to \\$26 million, the company said Monday."
+    },
+    {
+      "index": 3820,
+      "label": 1,
+      "text": "God help us, Yuvi replaces Akash The Team India think tank has put its foot in the mouth again by replacing a specialist opener Akash Chopra by the ODI specialist Yuvraj Singh."
+    },
+    {
+      "index": 1328,
+      "label": 1,
+      "text": "Czech Republic Crushes Sweden 6-1 (AP) AP - Milan Hejduk scored two goals as the Czech Republic routed Sweden 6-1 Tuesday night in the quarterfinals of the World Cup of Hockey."
+    },
+    {
+      "index": 4175,
+      "label": 1,
+      "text": "Cardinals hope to fire up offense at home St. Louis - They trudged off the field at Minute Maid Park wearing glazed expressions, looking anywhere but home plate. That #39;s where Jeff Kent was celebrating a victory that left the Houston Astros one win from their first World Series."
+    },
+    {
+      "index": 4141,
+      "label": 1,
+      "text": "Shakhtar to beat Celtic twice, bets Marica Donetsk, Ukraine, Oct. 20 -- Shakhtar Donetsks Romanian teenage forward Ciprian Marica believes his sides strong team spirit will see them beat Celtic twice in the UEFA Champions League."
+    },
+    {
+      "index": 3759,
+      "label": 3,
+      "text": "Sony looks under the Christmas tree Americans will go gadget shopping this holiday season even if oil prices go up, Sony execs say."
+    },
+    {
+      "index": 684,
+      "label": 0,
+      "text": "Thatcher case twist as list of alleged coup backers vanishes THE Thatcher saga took a dramatic twist last night when it emerged a key witness in the police investigation has disappeared, taking with him a list of wealthy individuals who supposedly bankrolled an alleged coup attempt in oil-rich Equatorial Guinea."
+    },
+    {
+      "index": 25,
+      "label": 3,
+      "text": "News: Sluggish movement on power grid cyber security Industry cyber security standards fail to reach some of the most vulnerable components of the power grid.\\"
+    },
+    {
+      "index": 6584,
+      "label": 1,
+      "text": "Tough courses  #39;killing excitement #39; RICHARD Green is campaigning for a fair go for players in a bid to make home tour tournaments more exciting this summer. Green blasted the brutal course set-up for last week #39;s Australian Open, claiming it "
+    },
+    {
+      "index": 5786,
+      "label": 0,
+      "text": "UN Council Votes Ivory Coast Arms Embargo (Reuters) Reuters - The U.N. Security Council on\\Monday imposed an immediate arms embargo on Ivory Coast and\\voted to punish key government and rebel leaders with\\additional sanctions next month."
+    },
+    {
+      "index": 3900,
+      "label": 0,
+      "text": "Rugby: Kiwis earn draw New Zealand hold Australia 16-16 in the first game of the 2004 Tri-Nations series."
+    },
+    {
+      "index": 6073,
+      "label": 1,
+      "text": "Hokies making statement about ACC title intentions The annual summer barbecues that Ralph Friedgen and Frank Beamer co-host at their lake homes in Georgia may be a little less cordial after the way Beamer #39;s Virginia Tech Hokies waxed Friedgen #39;s Maryland Terrapins 55-6 last night."
+    },
+    {
+      "index": 3588,
+      "label": 3,
+      "text": "Google launches mobile messaging service Putting some truth to the rampant rumours that Google was getting into the instant messaging business, the company has announced the beta test release of Google SMS, the mobile phone equivalent of IM."
+    },
+    {
+      "index": 239,
+      "label": 2,
+      "text": "After Wait, Google Set for Market Debut  NEW YORK (Reuters) - Shares of Google Inc. will make their  Nasdaq stock market debut on Thursday after the year's most  anticipated initial public offering priced far below initial  estimates, raising \\$1.67 billion."
+    },
+    {
+      "index": 1285,
+      "label": 3,
+      "text": "Intel To Start Tech Forum with New Chips Intel is expected to kick off its semi-annual developer forum Tuesday by demonstrating a new dual-core processor, something rival AMD showed off last week."
+    },
+    {
+      "index": 4023,
+      "label": 3,
+      "text": "Users Buoyed by Monthly Patch Releases OCTOBER 18, 2004 (COMPUTERWORLD) - Microsoft Corp. #39;s move to a monthly patch-release cycle one year ago this month has made it easier to install security updates for Windows and other products, IT managers said last weekeven as they were greeted with a "
+    },
+    {
+      "index": 5624,
+      "label": 1,
+      "text": "Lokomotiv Moscow captures league title Moscow, Russia (Sports Network) - Lokomotiv Moscow won the Russian Premier League championship on the final day of the season with a 2-0 victory over Shinnik Yaroslavl."
+    },
+    {
+      "index": 457,
+      "label": 3,
+      "text": "EDS Is Charter Member of Siebel BPO Alliance (NewsFactor) NewsFactor - Siebel Systems (Nasdaq: SEBL) has named EDS as the charter partner in Siebels' new business process outsourcing (BPO) global strategic-alliance program. The agreement expands the relationship between EDS and Siebel to provide a set of high-value managed products and service offerings targeted at the BPO and customer relationship management (CRM) marketplaces."
+    },
+    {
+      "index": 3736,
+      "label": 1,
+      "text": "Jackson the Wizard of Loz WHATEVER her status as an individual in the world of basketball, Lauren Jackson #39;s ultimate legacy will be what she achieves with her teams."
+    },
+    {
+      "index": 4505,
+      "label": 1,
+      "text": "Auburn's Obomanu Recalls 'The Drop' (AP) AP - Ben Obomanu used to be curious about the goats of the sports world, the guys who had the game in their hands and failed. \"Wow, I wonder how that guy feels,\" he'd ask himself. He doesn't have to ask anymore. Not since \"The Drop,\" his own moment of infamy when a chance to beat Mississippi last season slipped through his hands in the end zone, turning his dream game into a nightmare."
+    },
+    {
+      "index": 1519,
+      "label": 0,
+      "text": "Alleged U.S. Deserter Set to Surrender (AP) AP - Accused U.S. Army deserter Charles Jenkins left his Tokyo hospital for an American military base to surrender to military authorities Saturday, nearly 40 years after he allegedly defected to North Korea."
+    },
+    {
+      "index": 4547,
+      "label": 3,
+      "text": "Adobe Services Now Via Yahoo! Adobe Systems and Internet provider Yahoo! have announced a tie-up aimed at providing consumer services to Internet users. The two companies will introduce integrated products that feature Adobe services, increase the reach of Yahoo!"
+    },
+    {
+      "index": 4807,
+      "label": 2,
+      "text": "Shell Warns of New Cuts in Reserves of Oil and Gas The warning came during its earnings report and on a day when Shell said it would merge the two entities that make up the company, unifying the boards and management."
+    },
+    {
+      "index": 4813,
+      "label": 0,
+      "text": "Thai PM to Address Nation as More Bombs Hit South  PATTANI, Thailand (Reuters) - Bomb blasts rocked southern  Thailand on Friday hours before Thai Prime Minister Thaksin  Shinawatra was to address the nation as he faces his worst  crisis following the deaths of 85 Muslim protesters. A second  bomb exploded at a busy food stall in Yala province on Friday,  wounding nine bomb squad members who had arrived to investigate  an earlier blast that wounded three people, including one  policeman, hospital officials said."
+    },
+    {
+      "index": 3238,
+      "label": 1,
+      "text": "Titans Receiver Out With Knee Injury (AP) AP - Tennessee receiver Tyrone Calico will miss at least two to three weeks with torn cartilage in his left knee  #151; another big loss for the Titans' receiving corps."
+    },
+    {
+      "index": 177,
+      "label": 1,
+      "text": "Olympics: Emotional Zijlaard-van Moorsel defends time trial title ATHENS : Dutch cycling great Leontien Zijlaard-van Moorsel emotionally defended her Olympic time trial gold medal here. "
+    },
+    {
+      "index": 5325,
+      "label": 3,
+      "text": "IBM #39;s eServer Blue Gene For Sale IBM #39;s five-year, \\$100 million Blue Gene project on Monday bore commercial fruit as the Armonk, NY-based computer maker announced it was offering the supercomputer to anyone who has at least \\$1."
+    },
+    {
+      "index": 6542,
+      "label": 2,
+      "text": "Discovery Channel Tests Power of Licensing By rushing more than 700 products under the American Chopper brand as part of a new in-house licensing program, the cable channel is relying more heavily on licensing to market shows."
+    },
+    {
+      "index": 3698,
+      "label": 0,
+      "text": "US troops accelerate operations against Sunni insurgents _ US troops are on the offensive in Iraq ahead of the holy month of Ramadan, which is expected to start at the end of the week. The operations appear aimed at preventing a repeat of the "
+    },
+    {
+      "index": 4555,
+      "label": 3,
+      "text": "Panasonic, Toshiba delve into alternate energy A new home heating system from Panasonic is based on a hydrogen fuel cell; it both heats the house and produces hot water."
+    },
+    {
+      "index": 2405,
+      "label": 2,
+      "text": "IBM as PeopleSoft #39;s Hero? Hardly Big Blue --a white knight? It #39;s easy to see how industry watchers got carried away with speculation that IBM (IBM ) might be riding to rescue of beleaguered PeopleSoft (PSFT ). On Sept."
+    },
+    {
+      "index": 6382,
+      "label": 2,
+      "text": "Court bars MCI from making payments A federal court Wednesday barred No. 2 US long-distance carrier MCI Inc. from making further payments to cover more than \\$25 million in unauthorized expenses related to bankruptcy of predecessor WorldCom."
+    },
+    {
+      "index": 3766,
+      "label": 3,
+      "text": "Patent case challenges Microsoft #39;s  #39;AutoPlay #39; A federal judge has set a December date for a patent suit challenging  quot;AutoPlay quot; technology included in recent versions of Microsoft Windows."
+    },
+    {
+      "index": 6892,
+      "label": 1,
+      "text": "Auburn is likely the odd team out Auburn has put together one of the greatest years in school history, claiming a spot in today #39;s Southeastern Conference title game against No."
+    },
+    {
+      "index": 2397,
+      "label": 3,
+      "text": "Islands press Govt to reverse phone call decision Diplomats from a number of islands in the South Pacific are reported to be pressing the Government to reverse a decision to block all phone calls made to the islands."
+    },
+    {
+      "index": 5148,
+      "label": 3,
+      "text": "Salesforce.com pushes integration (InfoWorld) InfoWorld - Hosted CRM service provider Salesforce.com took another step forward last week in its strategy to build an online ecosystem of vendors that offer software as a service."
+    },
+    {
+      "index": 4473,
+      "label": 2,
+      "text": "Stocks Seen Lower as Oil Hits New High  NEW YORK (Reuters) - U.S. stock futures pointed to a lower  market open on Monday, as oil prices hit another record,  fueling worries that soaring energy costs will bite into  corporate profits."
+    },
+    {
+      "index": 4166,
+      "label": 2,
+      "text": "South African Miner in Hostile Bid for Gold Fields Harmony Gold Mining, the largest miner of South African gold, made a hostile bid yesterday to acquire Gold Fields Ltd., another South African miner, for 52."
+    },
+    {
+      "index": 4672,
+      "label": 0,
+      "text": "Vietnam Opens Bunker Used by Ho Chi Minh (AP) AP - Behind thick concrete walls and iron doors, Ho Chi Minh and other top Vietnamese leaders hid in secret underground tunnels during U.S. B-52 bombing raids to plot key military strategies that led to America's defeat in the Vietnam War."
+    },
+    {
+      "index": 4634,
+      "label": 1,
+      "text": "Belmont beats the best to take its place at the top Any time in the last decade and a half, yesterday's result would have been an upset. With a 3-2 victory over host Winchester, the Belmont girls' soccer team took the Middlesex League title from the Sachems for the first time in 16 years, and avenged a 1-1 tie with Winchester that was the only blemish on a 15-0-1 season."
+    },
+    {
+      "index": 1362,
+      "label": 1,
+      "text": "Serena falls to Capriati after chair ump #39;s miscue Unfairly, unbelievably, Serena Williams was robbed of a point by an umpire #39;s mistake at the US Open, just like her sister was at Wimbledon."
+    },
+    {
+      "index": 4442,
+      "label": 3,
+      "text": "New I.B.M. Report Will Warn of Computer Security Threats I.B.M. plans to begin releasing a monthly report of threats to computer networks in an effort to establish an indicator similar to the federal governments Homeland Security Advisory System."
+    },
+    {
+      "index": 741,
+      "label": 3,
+      "text": "Modified US space shuttle ready to fly next spring NASA said Thursday it had corrected flaws that caused the destruction of the space shuttle Columbia in February 2003 and that a modified shuttle would be ready to resume flights sometime next Spring."
+    },
+    {
+      "index": 6903,
+      "label": 3,
+      "text": "Sprint To Spend  #36;3 Billion on Network Upgrades (NewsFactor) NewsFactor - Sprint (NYSE: FON) will spend US #36;3 billion over the next three years to upgrade its U.S. wireless network, including the development of high-speed Internet services."
+    },
+    {
+      "index": 5888,
+      "label": 0,
+      "text": "US doctor says evacuations, body armor has helped save lives in &lt;b&gt;...&lt;/b&gt; The commander of the biggest US military hospital abroad said Tuesday that American troops body armor and speedy evacuations appear to be helping save lives in the "
+    },
+    {
+      "index": 2400,
+      "label": 0,
+      "text": "Dogs said to smell cancer signs  LONDON -- It has long been suspected that man's best friend has a special ability to sense when something is wrong with us. Now, the first experiment to verify that scientifically has demonstrated that dogs are able to smell cancer."
+    },
+    {
+      "index": 3834,
+      "label": 3,
+      "text": "Sun Reports Smaller Loss and Calls It a Turnaround As it struggled to increase sales and cut costs, Sun Microsystems managed to reduce its net loss in the first quarter to \\$174 million."
+    },
+    {
+      "index": 4490,
+      "label": 2,
+      "text": "Citigroup to Close Unit in Japan Citigroup Inc. said Monday it will close its trust banking unit in Japan within a year, after Japanese authorities ordered the US financial services giant to suspend its private banking business there."
+    },
+    {
+      "index": 1666,
+      "label": 3,
+      "text": "Microsoft Targets Solo Programmers with New Visual Studio Version ORLANDO, Fla.Microsoft Corp. announced another edition of its upcoming development tools family, releasing information on Visual Studio 2005 Standard Edition at the VSLive!"
+    },
+    {
+      "index": 7321,
+      "label": 2,
+      "text": "Trade Gap Swells More Than Expected The US trade deficit widened nearly 9 percent in October to a record \\$55.5 billion as sky-high oil prices helped propel imports into uncharted territory, the government said on Tuesday."
+    },
+    {
+      "index": 1709,
+      "label": 3,
+      "text": "Novell #39;s Microsoft attack completes Linux conversion Novell Inc. has completed its conversion to Linux by launching an attack on Microsoft Corp., claiming that the company has stifled software innovation and that the market will abandon Microsoft Windows at some point in the future."
+    },
+    {
+      "index": 4955,
+      "label": 2,
+      "text": "Consumer spending jumped in September WASHINGTON - Consumers, who substantially slowed down their spending in late summer, roared back to life in September, boosting their purchases by 0.6 percent."
+    },
+    {
+      "index": 6612,
+      "label": 2,
+      "text": "Gold Fields wins appeal to fight takeover Gold Fields Ltd. won an appeal on Friday in its battle to stave off a hostile \\$7.1 billion takeover by Harmony Gold Mining Co. that would create the world #39;s largest gold mining company."
+    },
+    {
+      "index": 4766,
+      "label": 2,
+      "text": "Ryanair agrees to repay 4M in an escrow account for the Walloon &lt;b&gt;...&lt;/b&gt; vueling writes  quot;Ryanair confirmed it had written to the Walloon authorities and agreed to repay 4M in an escrow account until Ryanairs appeal is heard and the European Courts make a definitive decision on this matter."
+    },
+    {
+      "index": 2317,
+      "label": 2,
+      "text": "Russian atmosphere hard for Westerners The government has eviscerated Russia #39;s Western-style oil company, Yukos, in what has been widely viewed as political payback."
+    },
+    {
+      "index": 3714,
+      "label": 3,
+      "text": "TSMC, Freescale expect initial production of 65nm SOI in 4Q 2005 Taiwan Semiconductor Manufacturing Company (TSMC) and Freescale Semiconductor expect to begin initial production of a high-speed 65nm silicon-on-insulator (SOI) process in the fourth quarter of 2005, with volume production pending on market demand "
+    },
+    {
+      "index": 2122,
+      "label": 3,
+      "text": "Hyperion targets broader base New Essbase 7X is intended to draw customers beyond Hyperion's usual corporate-finance crowd."
+    },
+    {
+      "index": 5744,
+      "label": 0,
+      "text": "Ivory Coast arms embargo backed ABIDJAN, Ivory Coast -- African leaders backed an arms embargo and other immediate UN sanctions against Ivory Coast yesterday, isolating President Laurent Gbagbo's hard-line government even further in its deadly confrontation with its former colonial ruler, France."
+    },
+    {
+      "index": 4754,
+      "label": 3,
+      "text": "AMD Rolls Out Low-Cost Net Access Device in India US chip maker Advanced Micro Devices AMD.N has unveiled a low-cost Internet access device that could cost just a few hundred dollars, aimed at first-time technology users in the developing world."
+    },
+    {
+      "index": 4337,
+      "label": 2,
+      "text": "China #39;s economy still sizzling, with GDP up 9.1 in Q3, but prices &lt;b&gt;...&lt;/b&gt; China #39;s economic boom is still roaring despite efforts to cool sizzling growth, with gross domestic product climbing 9.5 per cent in the first three quarters of this year, the government reported Friday."
+    },
+    {
+      "index": 1438,
+      "label": 2,
+      "text": "RealNetworks Ends Download 49-Cent Promo  SEATTLE (Reuters) - RealNetworks Inc. &lt;A HREF=\"http://www.investor.reuters.com/FullQuote.aspx?ticker=RNWK.O target=/stocks/quickinfo/fullquote\"&gt;RNWK.O&lt;/A&gt; is ending  its 49 cent-per-song music download service but will keep the  promotional prices in place for top 10 songs, the Internet  media and software company said on Thursday."
+    },
+    {
+      "index": 4110,
+      "label": 2,
+      "text": "S amp;P says may cut Constellation Brands #39; debt rating Standard  amp; Poor #39;s on Tuesday said it may cut the debt rating for Constellation Brands (STZ.N: Quote, Profile, Research) deeper into junk, after the wine and beer distributor said it had launched an unsolicited offer of \\$970 "
+    },
+    {
+      "index": 1808,
+      "label": 0,
+      "text": "Chronology of attacks on Westerners in Saudi Arabia Three suspected Muslim militants gunned down a Briton in the Saudi capital Riyadh on Wednesday, security sources and diplomats said."
+    },
+    {
+      "index": 7268,
+      "label": 3,
+      "text": "Lockheed to Launch Rocket; Boeing Gets New Date (Reuters) Reuters - Lockheed Martin Corp. on Monday\\announced that it will launch its Atlas V rocket on Dec. 17 as\\planned, while Boeing Co. waited to reschedule a launch of its\\Delta IV heavy-lift rocket that it was forced to abandon on\\Sunday."
+    },
+    {
+      "index": 2622,
+      "label": 1,
+      "text": "Court to hear case in gymnastics flap One way or another, Paul Hamm #39;s gold-medal odyssey is about to end. Whether he gets to keep the medal and the title he won a month ago in the Olympic men #39;s gymnastics all-around will be up to the sporting world #39;s highest authority."
+    },
+    {
+      "index": 2075,
+      "label": 1,
+      "text": "Safin stops Youzhny for China Open title Marat Safin won the China Open yestereday, beating fellow Russian Mikhail Youzhny, 7-6 (4), 7-5, to claim his first title in two years."
+    },
+    {
+      "index": 2509,
+      "label": 1,
+      "text": "Red Sox explode in the 8th for 12-5 win The New York Yankees are going to the playoffs, and they will probably go there as AL East champions, too. They just won #39;t be clinching the division in Fenway Park."
+    },
+    {
+      "index": 285,
+      "label": 0,
+      "text": "Darfur warring parties to meet in Nigeria for peace talks (AFP) AFP - Sudan's government and its foes in the Darfur region's rebel movements will meet on Monday for peace talks which mark a last chance for African diplomacy to solve the crisis before the United Nations steps in."
+    },
+    {
+      "index": 2098,
+      "label": 2,
+      "text": "Order for Saudi tankers goes to Hyundai Heavy DUBAI Hyundai Heavy Industries, the world #39;s largest shipbuilder, has won a Saudi order for two large oil tankers as OPEC pumps near capacity, lifting supertanker prices."
+    },
+    {
+      "index": 4697,
+      "label": 0,
+      "text": "Black Watch troops move into position The first units of a Black Watch battlegroup are due to arrive today in their new positions south of Baghdad as Tony Blair indicated that more British troops may replace them in the American-controlled zone before the end of the year."
+    },
+    {
+      "index": 6401,
+      "label": 0,
+      "text": "US-Israel ties hang on Palestinian Vote In a pace-setting adventure next January that could herald a new beginning in the Middle East or spell disaster for all is the election of a Palestinian successor to the charismatic Yasser Arafat and a new Baghdad regime that could bring to an end the "
+    },
+    {
+      "index": 6412,
+      "label": 0,
+      "text": "Protests in Canada over Ukraine crisis (AFP) AFP - Hundreds of Canadians, many of Ukrainian descent, braved freezing temperatures to protest what they consider to be the fixed outcome of the Ukrainian presidential election."
+    },
+    {
+      "index": 7077,
+      "label": 0,
+      "text": "Pakistan on back foot in four dayer (AFP) AFP - Pakistan was still struggling at lunch on the second day of their four-day tour match against Western Australia here despite claiming two wickets in the morning session."
+    },
+    {
+      "index": 325,
+      "label": 3,
+      "text": "One in four servers to run Linux by 2008 In a report, the research firm painted a bright future for the open source operating system, claiming that shipments of servers running Linux -- and revenues from those shipments -- will rise significantly over the next five years."
+    },
+    {
+      "index": 5804,
+      "label": 2,
+      "text": "S amp;P 500 Slides; Nasdaq, Dow Rise The Standard  amp; Poor #39;s 500-stock index slipped from a three-year high, dragged lower by energy shares including Exxon Mobil as crude-oil prices dropped to their lowest in almost two months."
+    },
+    {
+      "index": 2880,
+      "label": 1,
+      "text": "Ichiro now one hit from Sisler #39;s hits record In a fitting microcosm of the Seattle Mariners #39; season, Ichiro Suzuki took oen more step toward history while his embattled team suffered another loss."
+    },
+    {
+      "index": 4745,
+      "label": 1,
+      "text": "Sainsbury Ultimatum to Leeds Sebastian Sainsbury warned Leeds United chiefs today they face the stark choice of accepting his 25million bid or selling Elland Road."
+    },
+    {
+      "index": 6157,
+      "label": 1,
+      "text": "Gamecocks, Tigers brawl CLEMSON, SC South Carolina and Clemson duked it out in the closing minutes of today #39;s game at Clemson. Police, security and coaches tried to separate the teams, who scuffled before the game started and continually pushed and showed each other throughout."
+    },
+    {
+      "index": 1186,
+      "label": 0,
+      "text": "Saddam, Aides to Go on Trial Within Weeks - Daoud Iraq #39;s toppled leader Saddam Hussein and his top aides will go on trial within weeks, Iraqi Minister of State Kasim Daoud said on Sunday."
+    },
+    {
+      "index": 729,
+      "label": 2,
+      "text": "Now It #39;s Official: Economy Shrunk The US economy slowed more sharply in the second quarter than first thought as oil prices rose and the trade gap swelled, the government said on Friday in a report that confirmed momentum faltered in the spring."
+    },
+    {
+      "index": 6246,
+      "label": 3,
+      "text": "Trapeze Software Eases Services Delivery (Ziff Davis) Ziff Davis - Trapeze Networks this week will announce upgrades to its wireless LAN switch software."
+    },
+    {
+      "index": 6328,
+      "label": 1,
+      "text": "They #39;re not on same side Unable to reach an agreement on a one-year deal that pleases both sides, Al Leiter and the Mets finally were able to come to terms on something: It #39;s time both sides stop talking to each other and start looking elsewhere."
+    },
+    {
+      "index": 4939,
+      "label": 0,
+      "text": "China Lays Into  #39;Bush Doctrine #39; Ahead of US Poll On the eve of the US election, China laid into what it called the  quot;Bush doctrine, quot; said the Iraq war has destroyed the global anti-terror coalition and blamed arrogance for the problems dogging the United States worldwide."
+    },
+    {
+      "index": 3659,
+      "label": 3,
+      "text": "iPod plus photo-viewing Now it looks as if an additional function, coupled with a definitely major enhancement, will further boosts its popularity - and Apple #39;s profits."
+    },
+    {
+      "index": 1530,
+      "label": 2,
+      "text": "How airlines stand Here #39;s where some of the largest US and Canadian airlines stand in terms of restructuring their operations: - Air Canada: Will emerge from bankruptcy protection by end of September, with a smaller workforce, a reduced fleet, a focus on the no-frills "
+    },
+    {
+      "index": 3974,
+      "label": 2,
+      "text": "Stanley set sights on Elland Road for casino Stanley Leisure plc has announced a Stanley Casinos Limited plan to develop a casino complex on land adjacent to Leeds United #39;s Elland Road stadium."
+    },
+    {
+      "index": 3493,
+      "label": 0,
+      "text": "Alstom to sign 1 billion Euro in contracts with China (AFP) AFP - The French Group Alstom Saturday will sign contracts worth up to 1 billion Euros (1.23 billion dollars) in China for the delivery of trains and locomotives, French sources with knowledge of the deal revealed to AFP."
+    },
+    {
+      "index": 2583,
+      "label": 3,
+      "text": "Microsoft closes Hotmail to Outlook and Outlook Express users From today, new users of Microsoft #39;s Outlook and Outlook Express won #39;t be able to view Hotmail emails for free. The company has announced that in future the service will only be available to subscribers of the MSN premium services costing \\$19."
+    },
+    {
+      "index": 3491,
+      "label": 0,
+      "text": "Rumsfeld to Meet Foreign Defense Chiefs on Iraq  MANAMA (Reuters) - Defense Secretary Donald Rumsfeld was  set to meet defense chiefs from about 18 nations aboard a U.S.  aircraft carrier in the Gulf Saturday as the United States  looks to improve the security situation in Iraq with January  elections looming."
+    },
+    {
+      "index": 515,
+      "label": 1,
+      "text": "Gregg: I will help to close deal EVERTON chairman Bill Kenwright #39;s plans for a Russian revolution at Goodison Park may have thawed the cold war with director Paul Gregg."
+    },
+    {
+      "index": 393,
+      "label": 0,
+      "text": "U.S. Plane Attacks Najaf Rebels as Tanks Near Shrine  NAJAF, Iraq (Reuters) - A U.S. AC-130 gunship attacked  Shi'ite militia positions in the holy Iraqi city of Najaf early  on Monday after tanks reinforced the siege of a shrine at the  center of a nearly three-week insurgency."
+    },
+    {
+      "index": 623,
+      "label": 3,
+      "text": "Civil servants in net porn probe More than 200 staff at the Department of Work and Pensions have been disciplined for downloading porn at work."
+    },
+    {
+      "index": 6623,
+      "label": 2,
+      "text": "With work, Dana-Farber learns from '94 mistakes Nurse Teresa Mazeika has known the woman knitting in the blue reclining chair for months. But she asks Carolyn Harlow her name and birthday anyway, as she approaches with chemotherapy for Harlow's blood cancer. Mazeika, a 17-year nursing veteran at Dana-Farber Cancer Institute, isn't taking any chances that she is about to give the drug to the wrong patient."
+    },
+    {
+      "index": 3313,
+      "label": 3,
+      "text": "Microsoft Includes SP2 in Windows XP Embedded Customers using Windows XP Embedded will be able to use a downloadable preview to test the new software for conflicts with existing drivers."
+    },
+    {
+      "index": 3819,
+      "label": 2,
+      "text": "Options expensing delay not enough,say US senators A group of Republican senators vowed on Thursday to use the closing days of Congress this year to try and stop accounting rulemakers from requiring the expensing of stock options."
+    },
+    {
+      "index": 7564,
+      "label": 2,
+      "text": "Russia shrugs off US court freeze on oil giant Yukos auction MOSCOW (AFP) - Russia forged ahead with the weekend auction of the core asset of crippled oil giant Yukos despite a disputed US court order barring the sale, with state-controlled gas giant Gazprom entering the bidding."
+    },
+    {
+      "index": 6964,
+      "label": 0,
+      "text": "Putin doubts date of the elections, Allawi confirms it will be &lt;b&gt;...&lt;/b&gt; The Russian President Vladimir Putin has expressed his doubt that the Iraqi elections will be held at their due time. Putin said during his meeting with the Interim Iraqi prime minister Eyad Allawi that he "
+    },
+    {
+      "index": 4393,
+      "label": 1,
+      "text": "Tenth-Ranked Ga. Gets Past Ark. 20-14 (AP) AP - David Greene threw for a career-high 382 yards and two touchdowns, Thomas Brown rushed for 107 yards and No. 10 Georgia held off Arkansas 20-14."
+    },
+    {
+      "index": 6850,
+      "label": 2,
+      "text": "Wal-Mart Brightens Dec. Sales Forecast  NEW YORK (Reuters) - Wal-Mart Stores Inc. &lt;A HREF=\"http://www.investor.reuters.com/FullQuote.aspx?ticker=WMT.N target=/stocks/quickinfo/fullquote\"&gt;WMT.N&lt;/A&gt;, the  world's biggest retailer, on Monday brightened its outlook for  December sales at U.S. stores open at least a year, seeing  sales up 3 percent bolstered by post-Christmas spending."
+    },
+    {
+      "index": 4871,
+      "label": 0,
+      "text": "LIBERIA: Religious riots erupt in Monrovia, curfew imposed MONROVIA, 29 October (IRIN) - Religious riots between Christians and Muslims erupted in the Liberian capital Monrovia on Thursday night and continued on Friday morning until UN peacekeeping troops restored order and the government imposed an indefinite "
+    },
+    {
+      "index": 981,
+      "label": 3,
+      "text": "Spammers use sender authentication too, study says The technology hasn't been widely adopted, but spammers are taking it up at a faster rate than legitimate e-mailers."
+    },
+    {
+      "index": 187,
+      "label": 0,
+      "text": "Burundi Police Forcibly Disperse Tutsi Protest Police in Burundi #39;s capital, Bujumbura, used tear gas to break up a demonstration Wednesday held to protest the massacre of Congolese Tutsi refugees. "
+    },
+    {
+      "index": 6111,
+      "label": 1,
+      "text": "It takes 6 Gators to match Bowden There is no shortage of ways to measure Bobby Bowden #39;s stellar career as Florida State #39;s football coach. There are the 277 of his Division IA leading 350 wins here, which is "
+    },
+    {
+      "index": 7356,
+      "label": 0,
+      "text": "Afghan Forces Arrest 2 Taliban Leaders KANDAHAR, Afghanistan, Dec 14 -- Afghan forces have captured two top figures of the deposed Taliban government, including the personal security chief of leader Mohammad Omar, provincial officials said Tuesday."
+    },
+    {
+      "index": 4601,
+      "label": 1,
+      "text": "UPDATE 1-Bayern rein in Wolfsburg with Pizarro double Bayern Munich reined in Bundesliga leaders Wolfsburg on Tuesday with a 2-0 victory, courtesy of a double strike from Peruvian striker Claudio Pizarro in his first match in a month."
+    },
+    {
+      "index": 2463,
+      "label": 0,
+      "text": "Sudan 'foils Islamist coup plot' Sudan says it has foiled a coup plot by backers of detained Islamist leader, Hassan al-Turabi."
+    },
+    {
+      "index": 6782,
+      "label": 3,
+      "text": "Va. Biotech Looks to Md. For Inspiration Business and education leaders in Northern Virginia are working hard to lure biotechnology companies. But for a daunting reminder of how far they need to go, all they have to do is look at neighboring Maryland. &lt;FONT face=\"verdana,MS Sans Serif,arial,helvetica\" size=\"-2\" color=\"#666666\"&gt;&lt;B&gt;-The Washington Post&lt;/B&gt;&lt;/FONT&gt;"
+    },
+    {
+      "index": 2315,
+      "label": 1,
+      "text": "Bucs still seeking first offensive touchdown In good times and bad, the Tampa Bay Buccaneers could count on two things -taunch defense and stench offense. By Chris O #39;Meara, AP."
+    },
+    {
+      "index": 2816,
+      "label": 2,
+      "text": "Grand Jury Adds to HealthSouth Charges Federal prosecutors yesterday announced new perjury and obstruction-of-justice charges against HealthSouth Corp. founder Richard M. Scrushy, accusing the former chief executive of the rehabilitation "
+    },
+    {
+      "index": 2436,
+      "label": 3,
+      "text": "Linux security boost p2pnet.net News:- A European consortium, including Linux-distributor Mandrakesoft, has won an \\$8.6 million contract to boost Linux #39; security, says a TechWeb story, going on that the French Ministry of Defense is,  quot;expected to make the operating system "
+    },
+    {
+      "index": 4566,
+      "label": 2,
+      "text": "Bank rate stable to boost exports: Reddy Mumbai: Despite the revision of the Gross Domestic Product (GDP) and inflation rate, the Reserve Bank of India (RBI) had kept the bank rate stable at 6 per cent in the mid-term review of annual policy statement for the year 2004-05 in order to boost "
+    },
+    {
+      "index": 7358,
+      "label": 3,
+      "text": "Mindawn offers DRM-free music downloads (MacCentral) MacCentral - Mindawn is a new online music download service that differs from Apple Computer Inc.'s iTunes Music Store and other services in a few ways: It's not only compatible with Macs and PCs but with Linux computers too, its music is available in a lossless format, and there are no Digital Rights Management (DRM) restrictions. Mindawn launched in September and is picking up steam, according to its founder."
+    },
+    {
+      "index": 7511,
+      "label": 2,
+      "text": "White House May Pick Bernanke The White House, seeking a strong economic team to craft and sell key features of its second-term agenda, is considering tapping Federal Reserve Board member Ben S. Bernanke to serve as chairman "
+    },
+    {
+      "index": 6611,
+      "label": 1,
+      "text": "Kansas Gets Chance For Revenge Against Nevada The Jayhawks were &lt;b&gt;...&lt;/b&gt; The second-ranked Jayhawks can redeem themselves for one of their most frustrating losses last season Monday when they welcome the Wolf Pack to Allen Fieldhouse."
+    },
+    {
+      "index": 1130,
+      "label": 0,
+      "text": "Israeli Troops Kill Two Palestinians (AP) AP - Israeli troops killed two Palestinians in two separate incidents Friday, and Israeli helicopters fired three missiles at a Gaza warehouse the army said was used for making weapons."
+    },
+    {
+      "index": 423,
+      "label": 3,
+      "text": "Stopping spam at the source New antispam technology standards are on the way that promise to hit spammers where it hurts the most--their wallets. At issue is the ability to authenticate the original source of e-mail messages, a major "
+    },
+    {
+      "index": 6297,
+      "label": 3,
+      "text": "Publisher Files Copyright Suit Against Google An adult publishing company sued Google last week, alleging a dozen counts of copyright infringement. Perfect 10, a Beverly Hills, CA-based publisher of an adult-oriented magazine and Web sites, asserts that "
+    },
+    {
+      "index": 2736,
+      "label": 1,
+      "text": "Gunners Ready for Tough Test Fredrik Ljungberg admits Rosenborg have exceeded expectations in the Champions League, but is looking to put one over on his Scandinavian cousins tonight."
+    },
+    {
+      "index": 5084,
+      "label": 2,
+      "text": "CVS Profit Slips as Eckerd Expenses Weigh CVS Corp. (CVS.N: Quote, Profile, Research) , the No. 2 US drugstore chain, on Thursday reported a lower quarterly profit as it grappled with expenses tied to its recent purchase of Eckerd drug stores from JC Penney Co."
+    },
+    {
+      "index": 1576,
+      "label": 0,
+      "text": "Coalition holds off efforts to take rebel-run cities US surgical strikes continue in Fallujah, Samarra, and Tal Afar. But US says Iraqi forces are not ready to launch major attacks. By Howard LaFranchi."
+    },
+    {
+      "index": 4628,
+      "label": 1,
+      "text": "Baseball-Red Sox on Brink of World Series Victory  ST. LOUIS (Reuters) - Pedro Martinez pitched seven shutout  innings and Manny Ramirez hit a home run as the Boston Red Sox  beat the St. Louis Cardinals 4-1 Tuesday, moving to the brink  of their first World Series title since 1918."
+    },
+    {
+      "index": 6734,
+      "label": 0,
+      "text": "Turkey eyes \\$15 billion investment years ANKARA: Turkey is hoping to attract \\$15 billion of foreign investment between 2005 and 2007 through reforms designed to overhaul its economy and ease the country #39;s entry into "
+    },
+    {
+      "index": 1413,
+      "label": 3,
+      "text": "Longhorn to put squeeze on gadgets SAN FRANCISCO--Windows makes it easy to quickly download files to iPods and other portable storage devices--a little too easy in the minds of many IT managers."
+    },
+    {
+      "index": 5103,
+      "label": 3,
+      "text": "Modified mice help explain nicotine addiction WASHINGTON - Researchers in California, using genetically modified mice, say they #39;re closing in on understanding exactly what makes nicotine in tobacco so addictive."
+    },
+    {
+      "index": 1259,
+      "label": 1,
+      "text": "Button defends F1 decision Britain #39;s Jenson Button has justified his decision to leave BAR for Williams as the dispute over his future moves towards a conclusion."
+    },
+    {
+      "index": 3816,
+      "label": 3,
+      "text": "Update: Intel shelves plans for 4GHz Pentium 4 Intel Corp. has confirmed its near-term plans for its desktop processors before it reaches the multicore era. The company will not release a 4GHz version of its flagship Pentium 4 product, having decided instead to realign its engineers around the company's new design priorities, an Intel spokesman said Thursday."
+    },
+    {
+      "index": 250,
+      "label": 2,
+      "text": "Qantas wants better tax treatment MARK COLVIN: Qantas might have posted yet another record profit, but the national carrier #39;s boss, Geoff Dixon, claims earnings are being hampered by unfair subsidies for international carriers allowed to fly in and out of Australia. "
+    },
+    {
+      "index": 91,
+      "label": 2,
+      "text": "Sneaky Credit Card Tactics Keep an eye on your credit card issuers -- they may be about to raise your rates."
+    },
+    {
+      "index": 2097,
+      "label": 1,
+      "text": "Bekele, Isinbayeva top track athletes Names Ethiopian distance runner Kenenisa Bekele and Russian pole vaulter Yelena Isinbayeva were named male and female athletes of the year by the world track and field federation. Isinbayeva set eight world records in 2004, including one while winning the gold medal at the Olympics. Bekele won the 10,000 meters in Athens and finished second to Hicham El Guerrouj in ..."
+    },
+    {
+      "index": 6406,
+      "label": 2,
+      "text": "Probe Sought on Charges FDA Discredited Whistleblower The head of the Senate Finance Committee called on the US Department of Health and Human Services to launch a probe of allegations that the US Food and Drug Administration went out of its way to discredit a whistleblower."
+    },
+    {
+      "index": 1958,
+      "label": 2,
+      "text": "US Stocks Up, Ford Forecast Gives a Lift  NEW YORK (Reuters) - U.S. blue chips advanced on Friday  after Ford Motor Co. &lt;A HREF=\"http://www.investor.reuters.com/FullQuote.aspx?ticker=F.N target=/stocks/quickinfo/fullquote\"&gt;F.N&lt;/A&gt; raised its earnings forecasts, while  wireless technology provider Qualcomm Inc. &lt;A HREF=\"http://www.investor.reuters.com/FullQuote.aspx?ticker=QCOM.O target=/stocks/quickinfo/fullquote\"&gt;QCOM.O&lt;/A"
+    },
+    {
+      "index": 1341,
+      "label": 2,
+      "text": "The Discreet Charm of the Very Bourgeois Toy Store? F.A.O. Schwarz may be shuttered and dark, but its catalog is somersaulting back in the direction of well-heeled children and the adults who indulge them."
+    },
+    {
+      "index": 3407,
+      "label": 0,
+      "text": "Yellowknife parole officer found dead after visiting client in apartment (Canadian Press) Canadian Press - YELLOWKNIFE (CP) - The case of a parole officer apparently killed while she was visiting a client has devastated her colleagues."
+    },
+    {
+      "index": 3992,
+      "label": 0,
+      "text": "5 EU ministers back digital passports FLORENCE Interior ministers from the five largest West European countries have agreed to adopt digital fingerprinting on passports, officials here said, but a second day of talks on Monday found them still deadlocked on a plan to create migrant holding "
+    },
+    {
+      "index": 791,
+      "label": 3,
+      "text": "The Digital Transition If my car died tomorrow, I'd have a lot less angst picking its successor than I would if my TV conked out. &lt;FONT face=\"verdana,MS Sans Serif,arial,helvetica\" size=\"-2\"\\ color=\"#666666\"&gt;&lt;B&gt;-Rob Pegoraro&lt;/B&gt;&lt;/FONT&gt;"
+    },
+    {
+      "index": 4587,
+      "label": 2,
+      "text": "Thomson beats the Street on core strengths Thomson Corp., a provider of information services that was once Canada #39;s largest newspaper publisher, sailed past Street forecasts in its latest quarterly results released Tuesday."
+    },
+    {
+      "index": 4261,
+      "label": 0,
+      "text": "Britain Agrees to Redeploy Troops Britain agreed Thursday to meet a U.S. request for British troops to be moved into volatile central Iraq, a proposal that has met strong opposition within the governing Labour Party."
+    },
+    {
+      "index": 1455,
+      "label": 0,
+      "text": "Bush Declares Genocide in Sudan's Darfur (Reuters) Reuters - The United States declared on\\Thursday that the violence in Sudan's Darfur region amounted to\\genocide and urged the world to back an expanded African\\peacekeeping force to halt the bloodshed."
+    },
+    {
+      "index": 894,
+      "label": 0,
+      "text": "Nigerian troops set off on AU peace mission to Darfur (AFP) AFP - A 155-strong company of Nigerian infantry flew out of Abuja, heading for the war-torn western Sudanese region of Darfur to join an African Union force protecting ceasefire monitors."
+    },
+    {
+      "index": 1407,
+      "label": 1,
+      "text": "Chip shots NO LONG GAME: It had figured to be a whirlwind tour for John Daly -- from Germany to the Deutsche Bank Championship in our neck of the woods, then onward to the other side of the world to defend his Korean Open title. But his late commitment to the Deutsche Bank and the unusual Monday finish apparently wore him out. ..."
+    },
+    {
+      "index": 5502,
+      "label": 2,
+      "text": "Marsh says Putnam isn't on block Officials of embattled Marsh  amp; McLennan Cos. yesterday moved to squelch speculation that its Boston money management firm, Putnam Investments, will be divorced from its corporate parent, either in a sale to an outside buyer or through a private buyout engineered by Putnam executives."
+    },
+    {
+      "index": 3746,
+      "label": 0,
+      "text": "Football: Azerbaijan 0-1 England Michael Owen heads England's winner in the World Cup qualifier against Azerbaijan."
+    },
+    {
+      "index": 1263,
+      "label": 0,
+      "text": "Blast kills seven US Marines in Iraq A massive car bomb exploded on the outskirts of the Iraqi city of Fallujah, killing seven United States Marines and wounding several others, a US military official said."
+    },
+    {
+      "index": 5552,
+      "label": 1,
+      "text": "Senna suspension stands Madrid, Spain (Sports Network) - UEFA #39;s suspension and fine of Villarreal #39;s Marcos Senna was upheld on Thursday after an investigation into the player #39;s positive drug test."
+    },
+    {
+      "index": 3055,
+      "label": 2,
+      "text": "A Painful Mistake In a world in which the fortune OF a pharmaceutical company can rise and fall on the strength of a handful of blockbuster drugs, Vioxx was a giant."
+    },
+    {
+      "index": 7031,
+      "label": 3,
+      "text": "Large Gambian Rats Worry Fla. Officials (AP) AP - The Florida Keys, already dealing with invasive exotics from melaleuca to iguanas, have added another to the list of unwanted newcomers: the African Gambian pouch rat."
+    },
+    {
+      "index": 5732,
+      "label": 0,
+      "text": "India launches rural aid project India launches a \\$445m food-for-work programme aimed at tackling hunger in poor rural areas."
+    },
+    {
+      "index": 3492,
+      "label": 2,
+      "text": "Martha Stewart reports to jail to begin sentence the time she had to report to the country #39;s oldest federal prison for women. service of her sentence, quot; a Federal Bureau of Prisons statement said."
+    },
+    {
+      "index": 6285,
+      "label": 2,
+      "text": "Pulitzer shares surge on possible sale ST. LOUIS Pulitzer Incorporated shares spike more than 17 percent on news that the publisher of the St. Louis Post-Dispatch and two Arizona newspapers is considering a possible sale."
+    },
+    {
+      "index": 1746,
+      "label": 2,
+      "text": "Delta Pilots Tell Negotiators to Get Pact (Reuters) Reuters - Delta Air Lines Inc.'s pilots union on\\Tuesday directed its negotiators to work out an agreement to\\address the early retirement of a large number of pilots, which\\threatens to push the No. 3 U.S. airline into a Chapter 11\\bankruptcy filing."
+    },
+    {
+      "index": 2347,
+      "label": 0,
+      "text": "U.S. Won't Release Female Iraq Prisoners BAGHDAD, Iraq - Authorities insisted on Thursday that they won't give in to militants' demands to free female Iraqi prisoners despite the plea of a tearful British hostage begging Britain to save his life in a video released by his captors.    Meanwhile, Iraq's most powerful Shiite cleric, Grand Ayatollah Ali al-Sistani, said that increasing violence must not be used as a pretext for delaying elections scheduled for late January..."
+    },
+    {
+      "index": 4896,
+      "label": 1,
+      "text": "UPDATE 1-Beck to face Youzhny in St Petersburg final Unseeded Slovak Karol Beck reached the first final of his career at the St Petersburg Open, upsetting seventh-seeded Michael Llodra of France 6-4 2-6 6-1 on Saturday."
+    },
+    {
+      "index": 3031,
+      "label": 1,
+      "text": "A's Bullpen Blows Up and Angels Take Title Anaheim scored three runs in the eighth inning off Oakland relievers to rally for a victory and clinch the American League West title."
+    },
+    {
+      "index": 3542,
+      "label": 2,
+      "text": "Gazprom Plans LNG Terminal in US Gazprom came a step closer to the liquefied natural gas market on Friday, saying Petro-Canada would help in its goal to build plants in Russia and the United States."
+    },
+    {
+      "index": 4485,
+      "label": 0,
+      "text": "China rebuffs Powell over Taiwan recommendation China has rebuffed suggestions by US Secretary of State Colin Powell that it consider accepting the Taiwanese President #39;s offer of talks to reduce cross-strait tension."
+    },
+    {
+      "index": 5078,
+      "label": 0,
+      "text": "Blair Calls for World to Unite Prime Minister Tony Blair tried to bridge the trans-Atlantic rift over Iraq, urging a  quot;fractured, divided and uncertain quot; world to unite in the wake of President Bush #39;s election victory."
+    },
+    {
+      "index": 5383,
+      "label": 0,
+      "text": "French Troops Clash with Ivory Coast Protesters  ABIDJAN (Reuters) - French soldiers fired to disperse  protesters on Tuesday after days of rioting in Ivory Coast's  main city Abidjan as South Africa's President Thabo Mbeki gave  an upbeat assessment of a brief peace mission to the country."
+    },
+    {
+      "index": 170,
+      "label": 3,
+      "text": "10 features for a perfect browser   There are some  great  browsers  out there. But they all seem to have some slight niggles, different for  each, that make it hard for me to kick back and enjoy them.        While there are some projects out there to make browsers more useful for  some specialised purposes  or by bolting on handy  extensions, wouldn't it be great if these people could come up with a  standardised set of nice features like these? A lot of browsers may support  one or two, but I'll bet none have them all.  "
+    },
+    {
+      "index": 4003,
+      "label": 2,
+      "text": "Gold Fields ready to fight Harmony takeover Gold Fields Ltd. (GFI) said it rejected a takeover bid by Harmony Gold Mining Co. Ltd. to create the world #39;s leading gold mining group, saying it was not in its interests."
+    },
+    {
+      "index": 583,
+      "label": 1,
+      "text": "Pittman misses out Fani Halkia (1980), of Greece, clears a hurdle en route to winning a gold medal ahead of fifth place finisher Jana Pittman, of Australia."
+    },
+    {
+      "index": 1918,
+      "label": 3,
+      "text": "Corning begins work on Taiwan LCD facility Encouraged by the demand for LCDs, glass maker Corning on Thursday said it has broken ground for a second manufacturing facility in Taiwan."
+    },
+    {
+      "index": 4964,
+      "label": 1,
+      "text": "Rehhagel runs into adoring Greeks in Germany Otto Rehhagel, the German who led Greece to an upset win at Euro 2004, is amazed how many adoring Greeks there are in every corner of the world and how hard it is to pay for anything when he meets the grateful fans."
+    },
+    {
+      "index": 3535,
+      "label": 3,
+      "text": "Security Concerns Shelve MSN Messenger 7 Microsoft has suspended the beta testing of the next version of its MSN Messenger client because of a potential security problem, a company spokesperson says."
+    },
+    {
+      "index": 3380,
+      "label": 2,
+      "text": "STMicro may see windfall from Stern satellite move Shock jock Howard Stern #39;s jump to satellite radio could create a \\$180 million windfall for Europe #39;s biggest chip maker, STMicroelectronics (STM."
+    },
+    {
+      "index": 4536,
+      "label": 2,
+      "text": "To learn more LNM Holdings has steelmaking operations in eight countries with an annual steel production capacity of more than 32 million tons. ISG was formed in 2002 and bought the assets of bankrupt Bethlehem Steel Corp "
+    },
+    {
+      "index": 5096,
+      "label": 0,
+      "text": "Death threats on film-maker #39;s body A LETTER left on the body of a Dutch filmmmaker murdered in Amsterdam contained death threats against a Dutch politician, the justice minister said today."
+    },
+    {
+      "index": 3899,
+      "label": 0,
+      "text": "Warne takes six but India establish handy lead (Reuters) Reuters - World test wicket record holder Shane Warne grabbed six wickets as India established a handy 141-run first innings lead in the second test on Saturday."
+    },
+    {
+      "index": 3844,
+      "label": 0,
+      "text": "Vote counting begins in Afghan election KABUL, Afghanistan -- Vote counting started yesterday in Afghanistan's landmark election, widely expected to install US-backed interim leader Hamid Karzai as the war-ravaged country's first popularly chosen president."
+    },
+    {
+      "index": 6743,
+      "label": 0,
+      "text": "Gunfire Erupts During Powell Visit to Haiti  PORT-AU-PRINCE, Haiti (Reuters) - Shooting erupted on  Wednesday outside Haiti's presidential palace while Secretary  of State Colin Powell was inside talking with the interim  leaders of the violence-plagued country."
+    },
+    {
+      "index": 3486,
+      "label": 3,
+      "text": "Astronaut #39;s kudos to Rutan I applaud Burt Rutan and the SpaceShipOne team for their miraculous achievement of winning the Ansari X Prize. As an astronaut, I understand well the challenges they faced in reaching suborbital space."
+    },
+    {
+      "index": 6114,
+      "label": 0,
+      "text": "UN deadlock defeats cloning ban The United Nations has shelved efforts to draft a treaty banning the cloning of human embryos in a setback for the Bush administration."
+    },
+    {
+      "index": 5055,
+      "label": 0,
+      "text": "An ominous watershed? 4 more years of trauma? BEIRUT: Consistently second only to Ariel Sharon in terms of unpopularity among Arabs, US President George W. Bush #39;s re-election victory was greeted in the Arab world with a sense of disillusionment and foreboding."
+    },
+    {
+      "index": 5398,
+      "label": 3,
+      "text": "Brief: IBM integrates Enigma technology into auto dealer portal Enigma's 3C Platform is designed to help IBM streamline business processes for automotive OEMs and dealers."
+    },
+    {
+      "index": 1207,
+      "label": 0,
+      "text": "Former Saddam Deputy Arrested in Iraq (AP) AP - Iraqi authorities claimed on Sunday to have captured Izzat Ibrahim al-Douri, the most wanted member of Saddam Hussein's ousted dictatorship, but there was confusion over the report, as the Iraqi defense minister said word of his arrest was \"baseless.\""
+    },
+    {
+      "index": 6231,
+      "label": 3,
+      "text": "Skulls Trojan keelhauls Symbian phones Users with Symbian-based mobile phones have been hit by malicious code that disables smartphone features. Skulls, a Trojan horse program that poses as gaming software, is one of the first examples of malicious code to successfully infect mobiles."
+    },
+    {
+      "index": 1467,
+      "label": 1,
+      "text": "GAME DAY RECAP Thursday, September 09 Bobby Madritsch pitched eight shutout innings and the Seattle Mariners ended a seven-game losing streak Thursday night with a 7-1 victory over Boston, dropping the Red Sox 3 games behind the first-place New York Yankees in the AL East."
+    },
+    {
+      "index": 7526,
+      "label": 0,
+      "text": "Sharon decides Israel to attend London Mideast peace conference Report: Official announcement due next week during British PM Blair #39;s Israel visit. Conference to be confined to PA reforms, will not deal with borders, refugees, settlers and future of Jerusalem."
+    },
+    {
+      "index": 1821,
+      "label": 1,
+      "text": "Giants' Stoutmire Tears ACL; Lost for Season  EAST RUTHERFORD, N.J. (Sports Network) - The New York  Giants placed defensive back Omar Stoutmire on injured reserve  Wednesday after he tore his anterior cruciate ligament in  Sunday's season-opening 31-17 loss in Philadelphia."
+    },
+    {
+      "index": 744,
+      "label": 2,
+      "text": "HP to tempt holiday shoppers with sights and sounds The computer-hardware giant, best known for products such as PCs and printers, on Friday laid out its plan to become a brand-name in consumer electronics products such as flat-screen TVs, music players and the devices that move content between them."
+    },
+    {
+      "index": 1798,
+      "label": 1,
+      "text": "GM Plans to Use Woods More Creatively (AP) AP - General Motors Corp. is thrilled that Tiger Woods will promote Buick for the next five years, but GM chairman Rick Wagoner says the automaker could make better use of the world's best-known golfer."
+    },
+    {
+      "index": 3641,
+      "label": 1,
+      "text": "Caminiti, 41, dies of heart attack SAN DIEGO - Ken Caminiti was never short of fearless on a baseball field. He made incredible stops at third base, swatted home runs from both sides of the plate and played through pain that would wither most men."
+    },
+    {
+      "index": 2195,
+      "label": 0,
+      "text": "Iraq #39;s Sunni-Shiite tension rising The killing of two Sunni clerics earlier this week could be part of a slide toward sectarian civil war, analysts say. By Howard LaFranchi  Staff writer of The Christian Science Monitor."
+    },
+    {
+      "index": 3870,
+      "label": 2,
+      "text": "Demand For Oil Exceeds Forecasts Oil demand is rising faster than predicted this year as OPEC pumps more low-quality oil in a failed bid to reduce record prices, according to International Energy Agency, an adviser to 26 industrialized nations."
+    },
+    {
+      "index": 7258,
+      "label": 2,
+      "text": "Do-not-call bill could be introduced today The federal government hopes to introduce legislation today to establish a do-not-call registry for consumers who want to stop endless telemarketing pitches."
+    },
+    {
+      "index": 2857,
+      "label": 2,
+      "text": "Hasbro's No Conehead Its Saturday Night Live version of \"Trivial Pursuit\" is good strategy for staying ahead of age compression."
+    },
+    {
+      "index": 5573,
+      "label": 2,
+      "text": "Europe Clears Pay TV Deal, Creating Rival to BSkyB The European Commission approved a joint venture that would group two Hollywood movie studios with a video-on-demand company to compete with Rupert Murdoch's BSkyB company."
+    },
+    {
+      "index": 1917,
+      "label": 1,
+      "text": "Tigers Clip Indians 6-4 (AP) AP - Eric Munson and Omar Infante each hit two-run homers and Detroit's bullpen stayed busy all night Thursday, leading the Tigers to a 6-4 win over the Cleveland Indians."
+    },
+    {
+      "index": 3391,
+      "label": 1,
+      "text": "Head2Head Reader Responses The Packers have a far better shot at making the playoffs than the Titans. The Packers play in a much easier division, which gives them a better chance at winning the magic number of games (10?"
+    },
+    {
+      "index": 3376,
+      "label": 1,
+      "text": "Mauresmo books a last-eight place FILDERSTADT, Germany -- Amelie Mauresmo stated her determination to stay World No. 1 by surging into the quarterfinals of the Filderstadt Grand Prix in Germany with a 7-5 6-4 win over Patty Schynder."
+    },
+    {
+      "index": 6063,
+      "label": 3,
+      "text": "McCain again opposes the president Global warming needs more attention, according to John McCain, and President Bush needs to lead the way. I listened to some of the hearings on this subject this week, and I must say the people testifying are "
+    },
+    {
+      "index": 7284,
+      "label": 0,
+      "text": "Afghanistan Official Bashardost Resigns (AP) AP - An Afghan Cabinet minister resigned Monday after President Hamid Karzai rejected his drive to shut down relief groups he accused of wasting money on expensive cars and houses."
+    },
+    {
+      "index": 3961,
+      "label": 1,
+      "text": "Martin #39;s Tour de Corse win hands WRC title to Loeb Motorsport.com. Markko Martin dominated the this year #39;s edition of the legendary Tour de Corse rally, the 14th round of the 2004 World Rally Championship."
+    },
+    {
+      "index": 4120,
+      "label": 3,
+      "text": "Album-on-a-card p2pnet.net News:- If you #39;re in Britain and you see people peering intently at their mobile phones, tapping their feet and snapping their fingers at the same time, they might be checking out the new Robbie Williams Greatest Hits album."
+    },
+    {
+      "index": 447,
+      "label": 3,
+      "text": "Lycos offers people and discussion search Terra Lycos SA introduced two search tools on its Lycos U.S. Internet site on Monday as part of a recently announced strategy to focus on services that allow users to connect with others."
+    },
+    {
+      "index": 4268,
+      "label": 3,
+      "text": "Strong Server, PC Sales Boost Microsoft Revenue The company's earnings beat Wall Street expectations."
+    },
+    {
+      "index": 4803,
+      "label": 3,
+      "text": "UK gov #39;t report cites merits of open source Open source software proponents received a potential boost from the UK government Thursday with a release of a report citing the well-documented advantages on the server side, but also growing maturity on the desktop front."
+    },
+    {
+      "index": 2950,
+      "label": 1,
+      "text": "Novak, Canas Top Dogs Left at ATP Shanghai The seedings held Friday in the quarterfinals at the ATP stop in Shanghai, with No. 2 Jiri Novak stopping No. 8 Jan-Mike Gambill, and No."
+    },
+    {
+      "index": 6445,
+      "label": 2,
+      "text": "WTO approves sanctions against US The European Union, Japan and others will be able to impose heavy sanctions against US firms dumping goods from early next year."
+    },
+    {
+      "index": 444,
+      "label": 0,
+      "text": "Israel Accelerates Settlement Drive As Sharon Pushes On With Gaza &lt;b&gt;...&lt;/b&gt; The Israeli government was accelerating its settlement program Monday with plans to build hundreds of new homes in the West Bank, bolstered by a US softening of opposition to new construction projects."
+    },
+    {
+      "index": 117,
+      "label": 3,
+      "text": "iPod Comparison Newsday #146;s Stephen Williams reports on seeing Sony #146;s NW-HD1 audio player in a store:  #147; #145;How #146;s it compare to the iPod? #146; I asked a salesman.  #145;Battery life is a lot longer, up to 30 hours, #146; he said.  #145;The LCD readout is kind of dim, #146; I said.   #146;Battery life is a lot longer,"
+    },
+    {
+      "index": 7260,
+      "label": 3,
+      "text": "Sun Unveils Next Generation Client Technology SANTA CLARA, Calif., Dec. 13 /PRNewswire-FirstCall/ -- Sun Microsystems, Inc. (NASDAQ:SUNW) today unveiled its next generation Sun Ray(TM) Server Software 3.0 an interoperable, platform that enables instant "
+    },
+    {
+      "index": 6735,
+      "label": 1,
+      "text": "Crowton Steps Down as BYU Football Coach  PROVO, Utah (Sports Network) - Gary Crowton has resigned  from his position as the head football coach at Brigham Young."
+    },
+    {
+      "index": 516,
+      "label": 0,
+      "text": "Straw: Sudan Must Help Displaced People (AP) AP - British Foreign Secretary Jack Straw, touring a sprawling desert camp housing 40,000 displaced people from the troubled western Darfur region, urged the Sudanese government to do more to make it safe for the frightened refugees to return home."
+    },
+    {
+      "index": 5319,
+      "label": 1,
+      "text": "Beckham Practicing Again With Real Madrid David Beckham trained with Real Madrid on Monday for the first time since breaking two ribs last month during a World Cup qualifier."
+    },
+    {
+      "index": 42,
+      "label": 0,
+      "text": "Politics an Afterthought Amid Hurricane (AP) AP - If Hurricane Charley had struck three years ago, President Bush's tour through the wreckage of this coastal city would have been just the sort of post-disaster visit that other presidents have made to the scenes of storms, earthquakes, floods and fires."
+    },
+    {
+      "index": 3548,
+      "label": 2,
+      "text": "New pension 'would help millions' Britain's pension system could easily be replaced by a new payment that would make millions better off, a report says."
+    },
+    {
+      "index": 7393,
+      "label": 3,
+      "text": "Toshiba claims hard drive storage record Toshiba has developed what it claims are the world #39;s first hard disk drives based on perpendicular recording, a technology that can boost data density on a single 1.8in hard-disk platter to 40GB."
+    },
+    {
+      "index": 4726,
+      "label": 0,
+      "text": "Powell backpedals on Taiwan remarks US Secretary of State Colin Powell yesterday carefully avoided repeating a suggestion he made earlier this week of an eventual reunification of China and Taiwan."
+    },
+    {
+      "index": 467,
+      "label": 2,
+      "text": "Deal has S2io champing at the gigabit OTTAWA -- A local firm that says it can help shrink backup times at large data centres is growing its business thanks to an alliance with Sun Microsystems Inc."
+    },
+    {
+      "index": 687,
+      "label": 2,
+      "text": "Union leaders held under ESMA on Day 6 of strike New Delhi, August 26: The sixth day of the truckers strike on Thursday saw 12 more truckers being arrested under the Essential Services Maintenance Act (ESMA)in the Capital."
+    },
+    {
+      "index": 1855,
+      "label": 3,
+      "text": "Yahoo! Tunes In to Musicmatch Close watchers of the online music business no doubt noted yesterday #39;s announcement of Yahoo! #39;s (Nasdaq: YHOO) purchase of Musicmatch with interest."
+    },
+    {
+      "index": 1475,
+      "label": 0,
+      "text": "Jakarta bombing blamed on Malaysian fugitives The Indonesian police asserted Friday it would intensify the hunt of two Malaysian fugitives Azahari and Noordin Moh Top believed to be responsible for the Thursday #39;s bombing at the Australian embassy."
+    },
+    {
+      "index": 5641,
+      "label": 0,
+      "text": "Final respects paid to Arafat Palestinians pay their last respects to Yasser Arafat after chaotic scenes at his burial in Ramallah."
+    },
+    {
+      "index": 367,
+      "label": 2,
+      "text": "Oil prices look set to dominate The price of oil looks set to grab headlines as analysts forecast that its record-breaking run may well continue."
+    },
+    {
+      "index": 4049,
+      "label": 2,
+      "text": "MCI to Take \\$3.5 Billion Charge in 3Q Telecommunications firm MCI Inc. on Monday said it will take a hefty \\$3.5 billion charge in the third quarter to impair property, equipment and intangible assets related to its consumer phone business."
+    },
+    {
+      "index": 790,
+      "label": 0,
+      "text": "At Least 24 Killed Morocco Bush Crash (AP) AP - A bus, truck and taxi collided in a mountainous region of western Morocco Saturday, killing 24 people and injuring about 20 others, the official MAP news agency reported."
+    },
+    {
+      "index": 6436,
+      "label": 3,
+      "text": "Behaviour control by smartphone The Massachusetts Institute of Technology is developing mobile phones designed to learn users #39; daily habits so that they can predict what users will do, reports The Register."
+    },
+    {
+      "index": 4662,
+      "label": 3,
+      "text": "Google Acquires Satellite Mapping Firm Keyhole Google Acquires Satellite Mapping Firm Keyhole\\\\After a tip from Andy Beal, I checked out Keyhole Satellite Image mapping and local search tool and absolutely loved it. Basically, with Keyhole you get a satellite image of the world and can view streets in the major cities, political hotspots, and towns (mostly ..."
+    },
+    {
+      "index": 1063,
+      "label": 2,
+      "text": "Federated sales decline in August A slow August snapped an eight-month winning streak for Federated Department Stores Inc., which reported its first drop in sales since November."
+    },
+    {
+      "index": 4804,
+      "label": 0,
+      "text": "Japan steps up efforts for Iraq hostage release Japan has made last-ditch efforts to secure the release of a Japanese hostage facing execution in Iraq. A Japanese government official says efforts are still being made to free Shosei Koda, 24, but there have been no reports of any progress."
+    },
+    {
+      "index": 1871,
+      "label": 1,
+      "text": "Toyota confirms signing of Italian driver Jarni Trulli from Sauber Toyota confirmed Thursday that Jarno Trulli will drive for the Formula One team starting next season. The Italian signed a two-year contract two days ago and will partner German driver "
+    },
+    {
+      "index": 6861,
+      "label": 1,
+      "text": "Miller Takes Fourth Win in Five Races  BEAVER CREEK, Colorado (Reuters) - American Bode Miller won  a men's World Cup Alpine skiing downhill on Friday for his  phenomenal fourth victory in five races."
+    },
+    {
+      "index": 2985,
+      "label": 2,
+      "text": "China at G-7 Meeting for First Time China made its debut last night in the club of the world's leading economic powers, asinternational pressure mounts to change a decade-old currency peg that critics accuse of giving Chinese products an unfair competitive edge."
+    },
+    {
+      "index": 5000,
+      "label": 2,
+      "text": "Toyota #39;s quarterly profit drops Toyota Motor Corporation, the world #39;s second-largest carmaker, had an unexpected drop in quarterly profit as investment earnings declined at a truckmaking unit and a stronger yen cut the value of overseas sales."
+    },
+    {
+      "index": 572,
+      "label": 3,
+      "text": "Tiny telescope #39;s big discovery opens new doors WASHINGTON - A tiny telescope has spotted a giant planet circling a faraway star, using a technique that could open a new phase of planetary discovery."
+    },
+    {
+      "index": 1639,
+      "label": 3,
+      "text": "Japan Gadget Turns Plants Into Speakers (AP) AP - The therapeutic power of flowers takes on new meaning with a Japanese gadget that turns plants into audio speakers, making the petals and leaves tremble with good vibrations."
+    },
+    {
+      "index": 3442,
+      "label": 1,
+      "text": "English FA planning to introduce EPO tests this season The English FA plans to introduce tests for the blood-boosting drug EPO (erythropoietin) this season as part of its regular testing programme."
+    },
+    {
+      "index": 6362,
+      "label": 2,
+      "text": "Spaniards to run Luton airport after 551m deal Luton, Cardiff and Belfast International airports are to fall into the hands of a Spanish toll motorways operator through a 551m takeover of the aviation group TBI by a Barcelona-based Abertis Infrastructure."
+    },
+    {
+      "index": 3371,
+      "label": 3,
+      "text": "Nokia says Intel won't replace TI ... yet Nokia Corp. has no immediate plans to use Intel Corp.'s processors in its handsets, the Finnish phone maker said Thursday, tempering an announcement earlier this week that Intel is building a reference design for a Symbian OS (operating system) mobile phone based on Nokia's Series 60 user interface."
+    },
+    {
+      "index": 7578,
+      "label": 0,
+      "text": "Sudan govt unleashes offensive in South Darfur: SLA rebels CAIRO, Dec 17 (AFP) -- One of the two main rebel groups in Sudan #39;s war-torn Darfur region said that the government had launched an offensive on rebel-held towns in southern Darfur, denouncing it as a truce violation."
+    },
+    {
+      "index": 6303,
+      "label": 1,
+      "text": "Timberwolves go all way back Trailing by 12 points with 4 minutes, 27 seconds left, having gone longer than that since they last scored, the Minnesota Timberwolves could have been thinking about finally getting home after a week on the road."
+    },
+    {
+      "index": 3538,
+      "label": 2,
+      "text": "American Economist Expected to Win Nobel (AP) AP - Americans have dominated the annual Nobel Memorial Prize in Economic Sciences five years running, and it may not surprise Nobel watchers if the trend continues."
+    },
+    {
+      "index": 6750,
+      "label": 3,
+      "text": "Mutant book wins Guardian prize A book about the evolution of mutants and the science of abnormality has won the Guardian First Book Award 2004."
+    },
+    {
+      "index": 1484,
+      "label": 1,
+      "text": "Jim Mora #39;s lucky star Falcons need a healthy Michael Vick This is what #39;s known as lucking into it. Jim Mora gets his first head coaching job at any level, with the Atlanta Falcons, and finds Michael Vick waiting for him."
+    },
+    {
+      "index": 2042,
+      "label": 0,
+      "text": "Japan's army works out plan to cope with North Korean terror attack (AFP) AFP - Japan's army has worked out a secret plan to deal with possible large-scale terror attacks by North Korea, a press report said."
+    },
+    {
+      "index": 7357,
+      "label": 0,
+      "text": "Mesic Set to Recapture Croat Presidency (Reuters) Reuters - Croatia's liberal President Stjepan\\Mesic looked set to win a second term in elections on Sunday,\\exit polls released by state television showed."
+    },
+    {
+      "index": 5125,
+      "label": 0,
+      "text": "Israel, Egypt in Prisoner Swap  CAIRO (Reuters) - Israel released six Egyptian students  from prison on Sunday as part of a deal which includes freedom  for Israeli businessman and convicted spy Azzam Azzam, Egyptian  security sources said."
+    },
+    {
+      "index": 3285,
+      "label": 3,
+      "text": "McNealy: Microsoft needs Sun to beat IBM and Red Hat Whatever pleasantries once existed between Sun Microsystems and Red Hat have vanished. This won #39;t come as a shock to many of you."
+    },
+    {
+      "index": 1946,
+      "label": 0,
+      "text": "\\$78,000 for a Cane That Helped a Legend Walk the Line Many of Johnny Cash's possessions were sold at Sotheby's, collecting \\$3,984,260 for the Cash family, more than double the pre-auction estimate."
+    },
+    {
+      "index": 6095,
+      "label": 3,
+      "text": "A PC in the toaster? How mod! photos There's also room in the humidor and the Darth Vader helmet. Take a gander at some strange and wonderful creations."
+    },
+    {
+      "index": 2390,
+      "label": 1,
+      "text": "Happy returns for Cabrera Fly from New York to Colombia on Monday, be with your wife as she has surgery, make sure things are OK there, fly to Boston overnight on Tuesday and hit a game-winning home run in the 12th inning on Wednesday."
+    },
+    {
+      "index": 4293,
+      "label": 2,
+      "text": "Bank 'looks to block Glazer bid' The Financial Times claims Nomura, the Japanese bank, is involved in a plan to raise 200m to block a takeover of Man Utd by Malcolm Glazer."
+    },
+    {
+      "index": 3329,
+      "label": 2,
+      "text": "Boeing, Airbus competition escalates into trade war A decades-long struggle between the world's two largest aircraft makers escalated into a trade war between the United States and Europe, just as France-based Airbus stepped up plans to challenge Boeing for lucrative US defense contracts."
+    },
+    {
+      "index": 1802,
+      "label": 3,
+      "text": "Nokia, NEC Test New IP Multimedia Subsystem Two high-tech communications players have completed the first phase in a series of tests to show how a next-generation IP data and communications infrastructure works."
+    },
+    {
+      "index": 5133,
+      "label": 2,
+      "text": "Santander Takeover of Abbey Approved by UK #39;s FSA (Update1) The UK #39;s Financial Services Authority approved Santander Central Hispano SA #39;s 9.4 billion-pound (\\$17.4 billion) takeover of Abbey National Plc, paving the way for Europe #39;s biggest cross-border bank merger."
+    },
+    {
+      "index": 339,
+      "label": 1,
+      "text": "Source: Dolphins, Bears on Verge of Deal (AP) AP - The Chicago Bears agreed Saturday to trade receiver Marty Booker to the Miami Dolphins for unsigned Adewale Ogunleye  #151; if the Bears can reach a contract agreement with the Pro Bowl defensive end, a source close to the negotiations said."
+    },
+    {
+      "index": 2432,
+      "label": 3,
+      "text": "Rumors abound about Google #39;s browser &lt;a href=\"http://www.techtree.com/techtree/jsp/showstory.jsp?storyid=53949\"&gt;Google Browser on Its Way?&lt;/a&gt; &lt;font size=-1 color=#6f6f6f&gt;&lt;nobr&gt;Techtree.com&lt;/nobr&gt;"
+    },
+    {
+      "index": 611,
+      "label": 0,
+      "text": "China warns Singapore officials against future visits to Taiwan (AFP) AFP - China has warned Singapore officials against visiting Taiwan again after a \"private and unofficial\" trip by the city-state's new leader just weeks before he took office strained ties with Beijing."
+    },
+    {
+      "index": 4177,
+      "label": 3,
+      "text": "Microsoft Tests Advanced IM for Enterprises The Istanbul technology is meant to replace MSN chat and Windows Messenger. Microsoft has not released much information on the technology, which may not reach market until next year or even later."
+    },
+    {
+      "index": 6183,
+      "label": 2,
+      "text": "Lawyer says we #39;re good guys Drug giant Merck pulled its painkiller Vioxx because it increased the risk of heart attacks and strokes. Now the company may face thousands of lawsuits."
+    },
+    {
+      "index": 774,
+      "label": 1,
+      "text": "Change on the money One day after National Hockey League executive vice president and chief legal officer Bill Daly accused the NHL Players Association of engaging  quot;in a charade quot; with regards to negotiating a collective bargaining agreement -- and believes the start of the 2004-05 season is in jeopardy because the union wants to keep status quo -- Bruins owner Jeremy Jacobs said there's ..."
+    },
+    {
+      "index": 5677,
+      "label": 1,
+      "text": "Chance to Measure Up During his 14 seasons as an NFL assistant and head coach, Virginia Coach Al Groh was often involved in the evaluation of college prospects."
+    },
+    {
+      "index": 3108,
+      "label": 0,
+      "text": "New Poll Shows Bush and Kerry in Dead Heat (Reuters) Reuters - President Bush is now in a\\statistical dead heat with Democratic challenger Sen. John\\Kerry for the Nov. 2 election, in a tightening of the race\\after the first debate last week, a poll on Monday showed."
+    },
+    {
+      "index": 5178,
+      "label": 1,
+      "text": "Berkman tears ACL, may be out until June HOUSTON - Houston Astros star outfielder Lance Berkman suffered a torn ACL in his right knee and will undergo arthroscopic surgery within the next 10 days, the team announced Friday."
+    },
+    {
+      "index": 1524,
+      "label": 2,
+      "text": "Judge Finds Halliburton Settlement Unacceptable A federal judge in Dallas yesterday rejected a \\$6 million settlement in a shareholder suit that alleged Halliburton Co. engaged in accounting fraud, saying the lead plaintiffs #39; lawyer mishandled the case and may have settled for too little money."
+    },
+    {
+      "index": 2031,
+      "label": 1,
+      "text": "Auburn Converts Second Chance to Stun LSU Three days after Hurricane Ivan ravaged the state, in a game that almost did not take place, 14th-ranked Auburn rallied Saturday for dramatic 10-9 victory over No."
+    },
+    {
+      "index": 851,
+      "label": 1,
+      "text": "Sheffield day to day with sprained left ankle New York Yankees right fielder Gary Sheffield missed Sunday #39;s against the Toronto Blue Jays with a sprained left ankle. Sheffield is listed as day to day."
+    },
+    {
+      "index": 5212,
+      "label": 1,
+      "text": "Greene Leads No. 8 Georgia to Rout of Kentucky LEXINGTON, Kentucky (Sports Network) - David Greene became the winningest quarterback in Division IA history and Thomas Brown ran for 130 yards with three touchdowns to lead eighth-ranked Georgia to a 62-17 rout of Kentucky at Commonwealth Stadium."
+    },
+    {
+      "index": 5973,
+      "label": 0,
+      "text": "Nursery rhymes more violent than TV (Reuters) Reuters - Children's nursery rhymes contain 10 times more violence than television shows broadcast before the\\9 p.m. \"watershed\" after which more adult content can be shown, research has said."
+    },
+    {
+      "index": 6945,
+      "label": 0,
+      "text": "Dutchman suspected of aiding Saddam in war crimes is arrested A MAN suspected of helping former Iraqi leader Saddam Hussein commit war crimes and genocide by supplying him with materials for chemical weapons, has been arrested by the Netherlands authorities."
+    },
+    {
+      "index": 7559,
+      "label": 3,
+      "text": "Exploring Andromeda (SPACE.com) SPACE.com - Although winter officially begins on Dec. 21 at 7:40 a.m. EST, \\  one of the landmarks of the autumn sky is still readily visible, high toward \\  the south around 7 p.m. local time."
+    },
+    {
+      "index": 5042,
+      "label": 0,
+      "text": "Kidnappers In Iraq Seize Lebanese-American Contractor An Iraqi security official said gunmen abducted a Lebanese-American contractor who worked with the US Army in Iraq. Officials said gunmen snatched him when he answered the door at his Baghdad home overnight."
+    },
+    {
+      "index": 1890,
+      "label": 3,
+      "text": "AOL drops Microsoft antispam technology com September 16, 2004, 1:15 PM PT. This fourth priority #39;s main focus has been improving or obtaining CRM and ERP software for the past year and a half."
+    },
+    {
+      "index": 668,
+      "label": 3,
+      "text": "U.N. Agency Sees No Rapid Development of El Nino (Reuters) Reuters - Fears of a new El Nino, a phenomenon\\that brings extreme weather patterns, are unfounded despite\\unusual ocean temperatures which often herald the devastating\\weather anomaly, the World Meteorological Organization said\\Thursday."
+    },
+    {
+      "index": 4300,
+      "label": 1,
+      "text": "City Series-ly wounded With the Yanks out of the World Series, the city #39;s economy loses out on at least \\$40 million, according to studies by the controller #39;s office and other city agencies."
+    },
+    {
+      "index": 375,
+      "label": 3,
+      "text": "Agency reports climate change major problem Rising sea levels, disappearing glaciers in the Alps and more deadly heat waves are coming for Europeans because of global warming, Europes environmental agency warned Wednesday."
+    },
+    {
+      "index": 3721,
+      "label": 1,
+      "text": "Seattle Sunset The Seattle Storm raced to hot starts in both the first and second halves and never looked back, using the momentum to win their first WNBA world championship."
+    },
+    {
+      "index": 4504,
+      "label": 2,
+      "text": "Treasuries Mirror Oil's Climb (Reuters) Reuters - U.S. Treasury yields hit their lowest\\level in almost seven months on Monday as record high oil\\prices clouded the outlook for global economic growth."
+    },
+    {
+      "index": 7382,
+      "label": 0,
+      "text": "NKorea warns Japan against economic sanctions North Korea has warned Japan that it will treat economic sanctions as a  quot;declaration of war quot; and threatens to try to exclude Tokyo from six-party talks on Pyongyang #39;s nuclear arms programs."
+    },
+    {
+      "index": 3369,
+      "label": 1,
+      "text": "Astros Try to Go Up 2-0 Over Braves (AP) AP - The Houston Astros try to move a step closer to winning a playoff series for the first time, taking a 1-0 lead into Thursday's Game 2 against the Atlanta Braves at Turner Field."
+    },
+    {
+      "index": 1803,
+      "label": 1,
+      "text": "Hughes Seals Rovers Return Blackburn tonight installed Wales boss Mark Hughes as their new manager to take over from Graeme Souness. The identity of the appointment was not a surprise but the speed in which it was announced certainly was."
+    },
+    {
+      "index": 1870,
+      "label": 2,
+      "text": "Keep It in the Family The IRS is gunning for your inherited IRA. Follow these steps to avoid costly penalties."
+    },
+    {
+      "index": 2927,
+      "label": 1,
+      "text": "Spears, Stosur advance to quarterfinals American Abigail Spears advanced to the quarterfinals of the Korea Open on Wednesday with a 6-3, 1-6, 6-3 win over second-seeded Shinobu Asagoe of Japan."
+    },
+    {
+      "index": 7148,
+      "label": 3,
+      "text": "Sources: Sprint, Nextel closing in on \\$36B deal Sprint Corp. is in advanced talks to buy Nextel Communications Inc. for more than \\$36 billion in a mostly stock deal, sources familiar with the situation said today."
+    },
+    {
+      "index": 3607,
+      "label": 2,
+      "text": "Senate approves tax relief bill for manufacturers The Senate today passed a far-reaching, \\$136 billion corporate tax package that cuts taxes for businesses ranging from film companies to bow-and-arrow makers while closing tax loopholes and bringing US exporters in line with "
+    }
+  ],
+  "draws": [
+    [
+      {
+        "index": 118359,
+        "label": 2,
+        "text": "Summary Box: Symantec Snaps Up Veritas THE DEAL: Symantec Corp., best known for its Norton-branded software that fights computer viruses, is heading in a new direction with a \\$13.5 billion acquisition of data storage and backup specialist Veritas Software Corp."
+      },
+      {
+        "index": 34416,
+        "label": 0,
+        "text": "Ex-General Defeats Indonesia's Megawati, Test Awaits  JAKARTA (Reuters) - Former general Susilo Bambang Yudhoyono  has triumphed over incumbent Megawati Sukarnoputri in  Indonesia's first direct presidential vote, but now must  deliver promised tighter security, better government and more  jobs."
+      },
+      {
+        "index": 104230,
+        "label": 3,
+        "text": "Satellite Failure Hits Broadband Users (PC World) PC World - StarBand is hoping to provide temporary dial-up access to affected customers."
+      },
+      {
+        "index": 39923,
+        "label": 1,
+        "text": "Henman battles back after slow start Tim Henman overcame a slow start to edge ahead of Jurgen Melzer in Great Britain #39;s Davis Cup tie with Austria. Henman needed to win to keep the world group play-off alive after Great Britain #39;s earlier doubles "
+      },
+      {
+        "index": 99384,
+        "label": 2,
+        "text": "McDonald #39;s CEO Steps Down Due to Cancer McDonald #39;s Corp. (MCD.N: Quote, Profile, Research) President and Chief Executive Charlie Bell stepped down effective immediately to focus on his cancer treatment, the company said on Monday."
+      },
+      {
+        "index": 39998,
+        "label": 0,
+        "text": "Sagan dies at 69 Francoise Sagan, the rebellious French writer who won world fame as a teenager with Bonjour Tristesse, her 1954 bestseller about infidelity among the idle rich, has died of heart and lung failure at 69."
+      },
+      {
+        "index": 33562,
+        "label": 3,
+        "text": "Arrest made in Cisco source code theft ITWorld: Police in the UK have arrested a man in connection with the theft of source code from networking equipment maker Cisco Systems Inc."
+      },
+      {
+        "index": 103666,
+        "label": 1,
+        "text": "In case you were worried FOXBORO, Mass. -- In a game only a mudder could love, leave it to Corey Dillon to be the workhorse the Patriots needed on a down and dirty type of afternoon in rainy New England."
+      }
+    ],
+    [
+      {
+        "index": 16831,
+        "label": 3,
+        "text": "Apple Introduces New iMac (Article Central) At the Apple Expo in Paris this week, Apple Computer Inc. introduced the new iMac, the latest version of the popular consumer desktop computer."
+      },
+      {
+        "index": 107905,
+        "label": 2,
+        "text": "Free online credit reports begin Wednesday Consumers in 13 Western states will be able to grab free online copies of their credit reports starting Wednesday, as a new federal law is phased in."
+      },
+      {
+        "index": 107628,
+        "label": 1,
+        "text": "Americans sink or swim with Fish  quot;Take a hard hat and a pair of ear plugs, quot; was Lleyton Hewitt #39;s laconic advice to the United States team before they set off for the Davis Cup final against Spain."
+      },
+      {
+        "index": 30372,
+        "label": 0,
+        "text": "UN under fire for rejecting the voice of Taiwan After 12 years of failure it is time for Taiwan to adopt a new strategy in its quest to gain a seat at the United Nations, Minister of Foreign Affairs Mark Chen () said yesterday."
+      },
+      {
+        "index": 40898,
+        "label": 3,
+        "text": "AT T Wireless Sells Dedicated Messaging Device  NEW YORK (Reuters) - AT T Wireless Services Inc. &lt;A HREF=\"http://www.reuters.co.uk/financeQuoteLookup.jhtml?ticker=AWE.N qtype=sym infotype=info qcat=news\"&gt;AWE.N&lt;/A&gt;  launches a mobile e-mail and messaging device without voice  service on Monday, aiming to use a low price to tempt young  consumers."
+      },
+      {
+        "index": 45423,
+        "label": 2,
+        "text": "Forstmann Little to buy Talent Agency IMG Buyout firm Forstmann Little  amp; Co. Thursday said it would buy International Management Group, a leading talent agency that represents major sports and entertainment stars."
+      },
+      {
+        "index": 60655,
+        "label": 1,
+        "text": "Eagles Clobber Packers Donovan McNabb sets a career high with five touchdown passes and an Eagles' team-record 464 yards as Philadelphia outclasses the Packers, 47-17."
+      },
+      {
+        "index": 53427,
+        "label": 0,
+        "text": "Details of New John Kerry Television Ad (AP) AP - Details of a new television ad from Democratic presidential candidate John Kerry to begin airing this week:"
+      }
+    ],
+    [
+      {
+        "index": 6630,
+        "label": 0,
+        "text": "Injured Devers Can't Finish Hurdles ATHENS, Greece - Gail Devers, the most talented yet star-crossed hurdler of her generation, failed once again in the Olympics as she was struck by injury before the first hurdle. Devers, 37, who has three world championships in the 100-meter hurdles, pulled up short and screamed as she slid under the first hurdle..."
+      },
+      {
+        "index": 46436,
+        "label": 1,
+        "text": "Seven straight crowns for Yanks Once the ball jumped off Bernie Williams #39; bat in the bottom of the ninth inning, everyone in Yankee Stadium knew where it was going."
+      },
+      {
+        "index": 95235,
+        "label": 3,
+        "text": "Updated AOL focuses on security The revamped software for AOL's proprietary online service tackles spam and other Internet security issues."
+      },
+      {
+        "index": 87950,
+        "label": 2,
+        "text": "CORRECTED (OFFICIAL)-US Airways lenders OK aircraft use In NEW YORK story headlined  quot;US Airways lenders let carrier keep using aircraft, quot; please correct paragraph 3 to read ... US Airways said it has agreed to cure and perform for all but 36 aircraft, and has reached interim arrangements for 14 of these ."
+      },
+      {
+        "index": 91317,
+        "label": 0,
+        "text": "UN Security Council to Visit Africa for Talks on Sudan The 15-member United Nations Security Council heads to Africa this week to push for an end to 21 years of civil war in southern Sudan."
+      },
+      {
+        "index": 111630,
+        "label": 1,
+        "text": "Charges Have Been Filed In NBA Brawl It #39;s official, the notorious brawl last month between the Indiana Pacers, Detroit Pistons and some fans has resulted in criminal charges."
+      },
+      {
+        "index": 56304,
+        "label": 3,
+        "text": "Few Americans Buy Medicines Online, Study Finds (Reuters) Reuters - Few American adults have bought\\prescription drugs via the Internet, despite rising drug costs\\and increased pressure to import cheaper drugs from abroad,\\according to a new study released on Sunday."
+      },
+      {
+        "index": 9450,
+        "label": 2,
+        "text": "HHG gets out of red zone AMP spin-off HHG plc has produced a pound stg. 46 million (\\$A117 million) profit for the six months to June 30 - a massive turnaround from the pound stg."
+      }
+    ]
+  ],
+  "seeds": [
+    1250,
+    1251,
+    1252
+  ],
+  "max_article_tokens": 128
+}

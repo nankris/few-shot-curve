@@ -1,0 +1,7 @@
+{
+  "exit_code": 137,
+  "outcome": "Process killed during float32 weight loading at 108/311 tensors; no item scored",
+  "interpretation": "Memory pressure is plausible; OOM not independently confirmed",
+  "switch_reason": "CPU load failed; authorized L4 fallback",
+  "timestamp_utc": "2026-10-16T12:22:43.112239+00:00"
+}

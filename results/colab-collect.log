@@ -1,0 +1,66 @@
+[0;31m---------------------------------------------------------------------------[0m[0;31mRuntimeError[0m                              Traceback (most recent call last)[0;32m/tmp/ipykernel_943/3031233328.py[0m in [0;36m<cell line: 0>[0;34m()[0m
+[1;32m     12[0m     [0mtail[0m [0;34m=[0m [0mlog[0m[0;34m.[0m[0mread_text[0m[0;34m([0m[0;34m)[0m[0;34m[[0m[0;34m-[0m[0;36m2500[0m[0;34m:[0m[0;34m][0m [0;32mif[0m [0mlog[0m[0;34m.[0m[0mexists[0m[0;34m([0m[0;34m)[0m [0;32melse[0m [0;34m''[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     13[0m     [0;32mif[0m [0;34m'Traceback'[0m [0;32min[0m [0mtail[0m [0;32mor[0m [0mtime[0m[0;34m.[0m[0mmonotonic[0m[0;34m([0m[0;34m)[0m [0;34m>[0m [0mdeadline[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[0;32m---> 14[0;31m         [0;32mraise[0m [0mRuntimeError[0m[0;34m([0m[0;34mf'{n} predictions; {tail}'[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[0m[1;32m     15[0m     [0mtime[0m[0;34m.[0m[0msleep[0m[0;34m([0m[0;36m5[0m[0;34m)[0m[0;34m[0m[0;34m[0m[0m
+[1;32m     16[0m [0;32mwith[0m [0mtarfile[0m[0;34m.[0m[0mopen[0m[0;34m([0m[0;34m'/content/c125-results.tar.gz'[0m[0;34m,[0m [0;34m'w:gz'[0m[0;34m)[0m [0;32mas[0m [0mtf[0m[0;34m:[0m[0;34m[0m[0;34m[0m[0m
+[0;31mRuntimeError[0m: 1500 predictions;  k=1 draw=2 item=69; 44.0s
+980 new rows; k=1 draw=2 item=79; 44.4s
+990 new rows; k=1 draw=2 item=89; 44.8s
+1000 new rows; k=1 draw=2 item=99; 45.3s
+1010 new rows; k=1 draw=2 item=109; 45.7s
+1020 new rows; k=1 draw=2 item=119; 46.1s
+1030 new rows; k=1 draw=2 item=129; 46.5s
+1040 new rows; k=1 draw=2 item=139; 47.0s
+1050 new rows; k=1 draw=2 item=149; 47.4s
+1060 new rows; k=1 draw=2 item=159; 47.8s
+1070 new rows; k=1 draw=2 item=169; 48.3s
+1080 new rows; k=1 draw=2 item=179; 48.7s
+1090 new rows; k=1 draw=2 item=189; 49.1s
+1100 new rows; k=1 draw=2 item=199; 49.5s
+1110 new rows; k=1 draw=2 item=209; 49.9s
+1120 new rows; k=1 draw=2 item=219; 50.4s
+1130 new rows; k=1 draw=2 item=229; 50.8s
+1140 new rows; k=1 draw=2 item=239; 51.2s
+1150 new rows; k=1 draw=2 item=249; 51.6s
+1160 new rows; k=1 draw=2 item=259; 52.1s
+1170 new rows; k=1 draw=2 item=269; 52.5s
+1180 new rows; k=1 draw=2 item=279; 52.9s
+1190 new rows; k=1 draw=2 item=289; 53.3s
+1200 new rows; k=1 draw=2 item=299; 53.8s
+1210 new rows; k=2 draw=0 item=9; 54.5s
+1220 new rows; k=2 draw=0 item=19; 54.9s
+1230 new rows; k=2 draw=0 item=29; 55.4s
+1240 new rows; k=2 draw=0 item=39; 55.8s
+1250 new rows; k=2 draw=0 item=49; 56.2s
+1260 new rows; k=2 draw=0 item=59; 56.6s
+1270 new rows; k=2 draw=0 item=69; 57.1s
+1280 new rows; k=2 draw=0 item=79; 57.5s
+1290 new rows; k=2 draw=0 item=89; 57.9s
+1300 new rows; k=2 draw=0 item=99; 58.4s
+1310 new rows; k=2 draw=0 item=109; 58.8s
+1320 new rows; k=2 draw=0 item=119; 59.2s
+1330 new rows; k=2 draw=0 item=129; 59.6s
+1340 new rows; k=2 draw=0 item=139; 60.1s
+1350 new rows; k=2 draw=0 item=149; 60.5s
+1360 new rows; k=2 draw=0 item=159; 60.9s
+1370 new rows; k=2 draw=0 item=169; 61.4s
+1380 new rows; k=2 draw=0 item=179; 61.8s
+1390 new rows; k=2 draw=0 item=189; 62.2s
+1400 new rows; k=2 draw=0 item=199; 62.6s
+1410 new rows; k=2 draw=0 item=209; 63.1s
+1420 new rows; k=2 draw=0 item=219; 63.5s
+1430 new rows; k=2 draw=0 item=229; 63.9s
+1440 new rows; k=2 draw=0 item=239; 64.3s
+1450 new rows; k=2 draw=0 item=249; 64.8s
+1460 new rows; k=2 draw=0 item=259; 65.2s
+1470 new rows; k=2 draw=0 item=269; 65.6s
+1480 new rows; k=2 draw=0 item=279; 66.0s
+1490 new rows; k=2 draw=0 item=289; 66.5s
+1500 new rows; k=2 draw=0 item=299; 66.9s
+Traceback (most recent call last):
+  File "/content/c125/scripts/run.py", line 61, in <module>
+    assert check['same_prediction'],check
+           ~~~~~^^^^^^^^^^^^^^^^^^^
+AssertionError: {'k': 2, 'draw': 1, 'max_abs_logit_diff': 0.75, 'same_prediction': False}
+

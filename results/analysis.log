@@ -1,0 +1,96 @@
+{
+  "verdict": "DISPROVEN",
+  "conditions": [
+    {
+      "k": 0,
+      "accuracy_pct": 25.0,
+      "ci95_pct": [
+        20.333333333333332,
+        30.0
+      ],
+      "draw_accuracies_pct": [
+        25.0
+      ],
+      "draw_sample_variance_pp2": null,
+      "draw_sample_sd_pp": null,
+      "draw_range_pp": null
+    },
+    {
+      "k": 1,
+      "accuracy_pct": 25.222222222222218,
+      "ci95_pct": [
+        23.55555555555555,
+        26.888888888888886
+      ],
+      "draw_accuracies_pct": [
+        25.0,
+        25.0,
+        25.666666666666664
+      ],
+      "draw_sample_variance_pp2": 0.14814814814814709,
+      "draw_sample_sd_pp": 0.38490017945974914,
+      "draw_range_pp": 0.6666666666666643
+    },
+    {
+      "k": 2,
+      "accuracy_pct": 32.111111111111114,
+      "ci95_pct": [
+        29.999999999999993,
+        34.22222222222223
+      ],
+      "draw_accuracies_pct": [
+        35.0,
+        26.0,
+        35.333333333333336
+      ],
+      "draw_sample_variance_pp2": 28.037037037037045,
+      "draw_sample_sd_pp": 5.295001136641714,
+      "draw_range_pp": 9.333333333333336
+    },
+    {
+      "k": 4,
+      "accuracy_pct": 42.44444444444444,
+      "ci95_pct": [
+        38.333333333333336,
+        46.555555555555564
+      ],
+      "draw_accuracies_pct": [
+        40.0,
+        45.666666666666664,
+        41.66666666666667
+      ],
+      "draw_sample_variance_pp2": 8.48148148148147,
+      "draw_sample_sd_pp": 2.912298316018033,
+      "draw_range_pp": 5.666666666666664
+    },
+    {
+      "k": 8,
+      "accuracy_pct": 40.333333333333336,
+      "ci95_pct": [
+        36.0,
+        44.55555555555556
+      ],
+      "draw_accuracies_pct": [
+        52.666666666666664,
+        27.0,
+        41.333333333333336
+      ],
+      "draw_sample_variance_pp2": 165.4444444444444,
+      "draw_sample_sd_pp": 12.862520921049823,
+      "draw_range_pp": 25.666666666666664
+    }
+  ],
+  "rise_pp": 17.444444444444446,
+  "rise_ci95_pp": [
+    13.444444444444443,
+    21.555555555555554
+  ],
+  "flattening_pp": -2.1111111111111134,
+  "flattening_ci95_pp": [
+    -5.111111111111114,
+    0.7777777777777786
+  ],
+  "inputs_sha256": "5af1aeb684fbba27ef52b87e6e5eaca397352f6cec89cdc6057fcf8249580916",
+  "bootstrap_replicates": 10000
+}
+Four examples took a 0.6B model from 25.0% to 42.4%.

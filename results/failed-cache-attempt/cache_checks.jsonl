@@ -1,0 +1,6 @@
+{"k": 0, "draw": -1, "max_abs_logit_diff": 0.5, "same_prediction": true}
+{"k": 1, "draw": 0, "max_abs_logit_diff": 0.75, "same_prediction": true}
+{"k": 1, "draw": 1, "max_abs_logit_diff": 0.53125, "same_prediction": true}
+{"k": 1, "draw": 2, "max_abs_logit_diff": 0.6875, "same_prediction": true}
+{"k": 2, "draw": 0, "max_abs_logit_diff": 0.75, "same_prediction": true}
+{"k": 2, "draw": 1, "max_abs_logit_diff": 0.75, "same_prediction": false}
