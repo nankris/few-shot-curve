@@ -1,0 +1,9 @@
+model/
+*.safetensors
+*.bin
+.cache/
+__pycache__/
+*.pt
+*.gguf
+*.lock
+.cache/

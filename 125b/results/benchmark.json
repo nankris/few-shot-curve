@@ -1,0 +1,10 @@
+{
+  "created_ist": "2026-10-22T08:15:29.710020+05:30",
+  "rows": 70,
+  "seconds": 30.490006685256958,
+  "seconds_per_row": 0.4355715240750994,
+  "projected_full_hours": 1.016333556175232,
+  "cache": true,
+  "max_rss_mb": 3904.671875,
+  "includes_cache_warmup": false
+}

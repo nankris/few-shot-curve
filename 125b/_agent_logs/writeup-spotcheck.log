@@ -1,0 +1,11 @@
+B0 25.0
+D0 85.5
+B draws [np.float64(40.83), np.float64(37.33), np.float64(41.17), np.float64(33.17), np.float64(25.17), np.float64(45.33)] mean 37.167 sd 7.158 gain 12.167
+ class shares draw-avg [np.float64(47.5), np.float64(16.0), np.float64(28.0), np.float64(8.5)]
+D draws [np.float64(74.17), np.float64(77.33), np.float64(73.0), np.float64(74.17), np.float64(73.83), np.float64(74.67)] mean 74.528 sd 1.481 gain -10.972
+ class shares draw-avg [np.float64(25.9), np.float64(24.7), np.float64(37.6), np.float64(11.8)]
+D4-B4 37.361
+B item-only gain CI [ 9.86 14.44]
+B two-way gain CI (own impl, diff seed) [ 6.05 17.75]
+D item-only gain CI [-14.44  -7.56]
+D two-way gain CI (own impl, diff seed) [-14.69  -7.28]

@@ -1,0 +1,11 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{
+  "pool_v1": 1000,
+  "pool_v3a": 4000,
+  "union_indices": 5000,
+  "old_text_matches": 300,
+  "eligible": 2496,
+  "test_overlap": 0,
+  "dev_demo_overlap": 0
+}
+Frozen /workspace/drive-tig-2026-10-21/repos/125-few-shot-curve/125-few-shot-curve/125b/data/inputs.json beac3854afe696081d960862725c0e72874d1503fec2a161d5adc2693e50fb68

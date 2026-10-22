@@ -1,0 +1,27 @@
+{
+  "created_ist": "2026-10-22T08:18:53.354263+05:30",
+  "files": {
+    "README.md": "be7e9150c307f510c52383c4b8affba4807e1da239943528c582d606aabbab52",
+    "data/inputs.json": "beac3854afe696081d960862725c0e72874d1503fec2a161d5adc2693e50fb68",
+    "scripts/analyze.py": "47ad465ea17b1a090b5846f6523d4d2f0d0e5883cdf219b57fe45157c5a533e3",
+    "scripts/common.py": "7e5bcdd949b1766394b334cbf0b739449ec7ed9cf5888f7863c156202bfc2501",
+    "scripts/plot_gate.py": "f2e78c3e1cdae648b8b9cd30ce8141c908c90612f66e1eeb99f647a4cb67e709",
+    "scripts/prepare.py": "5fa61e8627d128984a80e0bc403e54d5b8ee567b28b4361bb680d2e316752c46",
+    "scripts/run.py": "709bdfa7bb46018e1ad6604ff28571433437a0f089516755cacc4becef4332c0",
+    "scripts/run_supervised.sh": "7227598da215e08320facfb14695e0362efea03abdce38c29bbfd7e00b92a545",
+    "scripts/test_reporting.py": "510bf2ad48a1a3ef48b0344fc96e42d9244bd9d888057df370ea9f94aea07e72",
+    "scripts/validate.py": "0b8778da6e5768ffc5779c94b4c2c609701b2b2142a39b749bc0e3190624b78b",
+    "scripts/verify_model.py": "30dbeff3b32cdc680a17bebbbfb8e3b3620c7f2dc7a7529c51f6a55db2cd7540"
+  },
+  "versions": {
+    "torch": "2.14.1+cpu",
+    "transformers": "5.20.2",
+    "datasets": "5.1.0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "tokenizers": "0.23.3",
+    "huggingface-hub": "2.2.0"
+  },
+  "test_predictions_exist": false
+}

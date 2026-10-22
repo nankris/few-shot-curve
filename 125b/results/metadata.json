@@ -1,0 +1,50 @@
+{
+  "contract": {
+    "inputs_sha256": "beac3854afe696081d960862725c0e72874d1503fec2a161d5adc2693e50fb68",
+    "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "prompt_sha256": "1d935e43068904b18465c6ff84c7cbc32234f234f46816fe479c614d3da88bb1",
+    "dtype": "float32",
+    "threads": 3
+  },
+  "created_ist": "2026-10-22T08:07:22.265320+05:30",
+  "model_path": "/workspace/drive-tig-2026-10-21/repos/126-eval-noise-two-points/126-eval-noise-two-points/model",
+  "torch": "2.14.1+cpu",
+  "transformers": "5.20.2",
+  "numpy": "2.5.4",
+  "platform": "Linux-6.12.94+-x86_64-with-glibc2.41",
+  "label_token_ids": {
+    "B": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "D": [
+      362,
+      425,
+      356,
+      422
+    ]
+  },
+  "prompt_examples": {
+    "B0": "<|im_start|>user\nClassify the news article. Choose exactly one label: A = World; B = Sports; C = Business; D = Science and Technology. Reply with only the label letter.\n\nArticle: Some retailers had luxurious weekend  quot;I think the start was very mixed, quot; said Howard Davidowitz, chairman of Davidowitz  amp; Associates, a national retail consulting and investment banking firm in New York.\nLabel:<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "B4_0": "<|im_start|>user\nClassify the news article. Choose exactly one label: A = World; B = Sports; C = Business; D = Science and Technology. Reply with only the label letter.\n\nArticle: Intel Delays Digital TV Chips (PC World) PC World - Chip maker postpones yet another product launch.\nLabel: D\n\nArticle: ABC apologizes for racy TO intro A naked Nicollette Sheridan, playing a character who specializes in sleeping around the neighborhood, jumps into the arms of the Eagles #39; Terrell Owens, the most infamous superstar in the NFL.\nLabel: B\n\nArticle: EU, Mercosur Divided at Trade Talks The European Union and Mercosur were wide apart on Wednesday in negotiations to form the world #39;s biggest free trade area despite a new EU offer to settle their differences, diplomats said.\nLabel: C\n\nArticle: Anglicans Criticize U.S. Church on Gays (AP) AP - An Anglican commission sharply criticized the U.S. Episcopal Church on Monday for consecrating a gay bishop and called on the Americans to apologize.\nLabel: A\n\nArticle: Some retailers had luxurious weekend  quot;I think the start was very mixed, quot; said Howard Davidowitz, chairman of Davidowitz  amp; Associates, a national retail consulting and investment banking firm in New York.\nLabel:<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "D0": "<|im_start|>user\nArticle: Some retailers had luxurious weekend  quot;I think the start was very mixed, quot; said Howard Davidowitz, chairman of Davidowitz  amp; Associates, a national retail consulting and investment banking firm in New York.\n\nWhich topic is this article about?\nA. World\nB. Sports\nC. Business\nD. Science/Technology\n\nAnswer with just the letter.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe answer is",
+    "D4_0": "<|im_start|>user\nArticle: Intel Delays Digital TV Chips (PC World) PC World - Chip maker postpones yet another product launch.\n\nWhich topic is this article about?\nA. World\nB. Sports\nC. Business\nD. Science/Technology\n\nAnswer with just the letter.<|im_end|>\n<|im_start|>assistant\nThe answer is D<|im_end|>\n<|im_start|>user\nArticle: ABC apologizes for racy TO intro A naked Nicollette Sheridan, playing a character who specializes in sleeping around the neighborhood, jumps into the arms of the Eagles #39; Terrell Owens, the most infamous superstar in the NFL.\n\nWhich topic is this article about?\nA. World\nB. Sports\nC. Business\nD. Science/Technology\n\nAnswer with just the letter.<|im_end|>\n<|im_start|>assistant\nThe answer is B<|im_end|>\n<|im_start|>user\nArticle: EU, Mercosur Divided at Trade Talks The European Union and Mercosur were wide apart on Wednesday in negotiations to form the world #39;s biggest free trade area despite a new EU offer to settle their differences, diplomats said.\n\nWhich topic is this article about?\nA. World\nB. Sports\nC. Business\nD. Science/Technology\n\nAnswer with just the letter.<|im_end|>\n<|im_start|>assistant\nThe answer is C<|im_end|>\n<|im_start|>user\nArticle: Anglicans Criticize U.S. Church on Gays (AP) AP - An Anglican commission sharply criticized the U.S. Episcopal Church on Monday for consecrating a gay bishop and called on the Americans to apologize.\n\nWhich topic is this article about?\nA. World\nB. Sports\nC. Business\nD. Science/Technology\n\nAnswer with just the letter.<|im_end|>\n<|im_start|>assistant\nThe answer is A<|im_end|>\n<|im_start|>user\nArticle: Some retailers had luxurious weekend  quot;I think the start was very mixed, quot; said Howard Davidowitz, chairman of Davidowitz  amp; Associates, a national retail consulting and investment banking firm in New York.\n\nWhich topic is this article about?\nA. World\nB. Sports\nC. Business\nD. Science/Technology\n\nAnswer with just the letter.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe answer is"
+  },
+  "prefix_lengths": {
+    "B4_0": 229,
+    "B4_1": 272,
+    "B4_2": 251,
+    "B4_3": 284,
+    "B4_4": 312,
+    "B4_5": 254,
+    "D4_0": 357,
+    "D4_1": 400,
+    "D4_2": 379,
+    "D4_3": 412,
+    "D4_4": 440,
+    "D4_5": 382
+  },
+  "cu": 0
+}
