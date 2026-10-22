@@ -16,3 +16,6 @@ node_modules/
 *.pt
 *.tar.gz
 *.tgz
+
+# internal working notes (kept local, not published)
+_agent_logs/

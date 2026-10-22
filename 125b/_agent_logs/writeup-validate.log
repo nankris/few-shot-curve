@@ -1,5 +1,0 @@
-{"status": "COMPLETE", "rows": 8400, "expected": 8400, "missing": 0, "data_overlap_checks": "PASS", "balanced_inputs": "PASS", "argmax": "PASS"}
-
-real	0m12.577s
-user	0m10.555s
-sys	0m0.937s

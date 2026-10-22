@@ -24,7 +24,7 @@ CIs use 10,000 paired item bootstraps, averaging the correctness across all thre
 
 ## Comparison with earlier experiments
 
-The user-provided #038 LoRA r16 result is 90.9%, and #024 linear probe is 89%. Our four-example mean is 42.44%, -48.46 pp versus LoRA and -46.56 pp versus the probe. These numbers are descriptive references: their test samples, model setup and training resources have not been matched or independently verified here. Prompt examples require no parameter updates; LoRA and a linear probe involve training.
+A LoRA r16 fine-tune from my [LoRA rank sweep](https://github.com/nankris/lora-rank-sweep) reached 90.9%, and a linear probe from my [tiny-model narrow-job study](https://github.com/nankris/tiny-model-narrow-job) reached 89%. Our four-example mean is 42.44%, -48.46 pp versus LoRA and -46.56 pp versus the probe. These numbers are descriptive references: their test samples, model setup and training resources have not been matched or independently verified here. Prompt examples require no parameter updates; LoRA and a linear probe involve training.
 
 ## Two-sentence takeaway
 
@@ -32,6 +32,6 @@ In this fixed letter-label prompt, four labelled examples raised accuracy from 2
 
 ## Sources and reproducibility
 
-Final scoring used full-prompt bfloat16 forwards on NVIDIA L4, with no prefix cache, and took 145.34 seconds for 3,900 predictions. A failed cached attempt was excluded in full after a numerical agreement check failed; it is retained in results/failed-cache-attempt/. The observed account balance delta across attempts was 0.43 CU (164.50 to 164.07, rounded to 0.01 CU); session c125 was explicitly stopped and the final usage snapshot showed zero active assignments. See results/compute.json and README.md for execution repairs and cost measurement limits.
+Final scoring used full-prompt bfloat16 forwards on NVIDIA L4, with no prefix cache, and took 145.34 seconds for 3,900 predictions. A failed cached attempt was excluded in full after a numerical agreement check failed; it is retained in results/failed-cache-attempt/. The observed account balance delta across attempts was 0.43 CU (164.50 to 164.07, rounded to 0.01 CU); the Colab session was explicitly stopped and the final usage snapshot showed zero active assignments. See results/compute.json and README.md for execution repairs and cost measurement limits.
 
 Public model: https://huggingface.co/Qwen/Qwen3-0.6B ; public data: https://huggingface.co/datasets/sh0416/ag_news . Frozen test texts, demonstration indices, revision, label scores and predictions are in results/. README.md specifies seeds, decision rule and reproduction commands; results/metadata.json records the execution environment. chart.png shows conditional CIs and all three draw accuracies.

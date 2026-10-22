@@ -37,8 +37,8 @@ fig,ax=plt.subplots(figsize=(8,4.8),layout='constrained')
 x=np.array([s['k'] for s in summary]); y=np.array([s['accuracy_pct'] for s in summary]); bounds=np.array([s['ci95_pct'] for s in summary])
 ax.errorbar(x,y,yerr=np.stack([y-bounds[:,0],bounds[:,1]-y]),fmt='o-',capsize=5,color='#206a8a',label='Mean accuracy; 95% item bootstrap CI')
 for j in range(3):ax.scatter(x[1:]+(j-1)*.10,[s['draw_accuracies_pct'][j] for s in summary[1:]],s=30,alpha=.7,label=f'Example draw {j+1}')
-ax.axhline(90.9,color='#888',ls='--',lw=1,label='#038 LoRA: 90.9% (reference)')
-ax.axhline(89,color='#bbb',ls=':',lw=1,label='#024 probe: 89% (reference)')
+ax.axhline(90.9,color='#888',ls='--',lw=1,label='LoRA r16 fine-tune: 90.9% (reference)')
+ax.axhline(89,color='#bbb',ls=':',lw=1,label='Linear probe: 89% (reference)')
 ax.set(xticks=x,xlabel='Labelled examples in prompt (total)',ylabel='Accuracy (%)',title='Few-shot learning: Qwen3-0.6B on 300 AG News articles')
 ax.grid(alpha=.2);ax.legend(fontsize=8,loc='best');fig.savefig(R/'chart.png',dpi=180)
 headline=f"Four examples took a 0.6B model from {y[0]:.1f}% to {y[3]:.1f}%."
@@ -66,7 +66,7 @@ CIs use 10,000 paired item bootstraps, averaging the correctness across all thre
 
 ## Comparison with earlier experiments
 
-The user-provided #038 LoRA r16 result is 90.9%, and #024 linear probe is 89%. Our four-example mean is {y[3]:.2f}%, {y[3]-90.9:+.2f} pp versus LoRA and {y[3]-89:+.2f} pp versus the probe. These numbers are descriptive references: their test samples, model setup and training resources have not been matched or independently verified here. Prompt examples require no parameter updates; LoRA and a linear probe involve training.
+A LoRA r16 fine-tune from my [LoRA rank sweep](https://github.com/nankris/lora-rank-sweep) reached 90.9%, and a linear probe from my [tiny-model narrow-job study](https://github.com/nankris/tiny-model-narrow-job) reached 89%. Our four-example mean is {y[3]:.2f}%, {y[3]-90.9:+.2f} pp versus LoRA and {y[3]-89:+.2f} pp versus the probe. These numbers are descriptive references: their test samples, model setup and training resources have not been matched or independently verified here. Prompt examples require no parameter updates; LoRA and a linear probe involve training.
 
 ## Two-sentence takeaway
 
@@ -74,7 +74,7 @@ In this fixed letter-label prompt, four labelled examples raised accuracy from {
 
 ## Sources and reproducibility
 
-Final scoring used full-prompt bfloat16 forwards on NVIDIA L4, with no prefix cache, and took 145.34 seconds for 3,900 predictions. A failed cached attempt was excluded in full after a numerical agreement check failed; it is retained in results/failed-cache-attempt/. The observed account balance delta across attempts was 0.43 CU (164.50 to 164.07, rounded to 0.01 CU); session c125 was explicitly stopped and the final usage snapshot showed zero active assignments. See results/compute.json and README.md for execution repairs and cost measurement limits.
+Final scoring used full-prompt bfloat16 forwards on NVIDIA L4, with no prefix cache, and took 145.34 seconds for 3,900 predictions. A failed cached attempt was excluded in full after a numerical agreement check failed; it is retained in results/failed-cache-attempt/. The observed account balance delta across attempts was 0.43 CU (164.50 to 164.07, rounded to 0.01 CU); the Colab session was explicitly stopped and the final usage snapshot showed zero active assignments. See results/compute.json and README.md for execution repairs and cost measurement limits.
 
 Public model: https://huggingface.co/Qwen/Qwen3-0.6B ; public data: https://huggingface.co/datasets/sh0416/ag_news . Frozen test texts, demonstration indices, revision, label scores and predictions are in results/. README.md specifies seeds, decision rule and reproduction commands; results/metadata.json records the execution environment. chart.png shows conditional CIs and all three draw accuracies.
 '''

@@ -1,5 +1,5 @@
 import pathlib,subprocess
-root=pathlib.Path('/content/c125');r=root/'results'
+root=pathlib.Path('/content/fewshot');r=root/'results'
 a=r/'failed-cache-attempt';a.mkdir(exist_ok=True)
 for name in ['predictions.jsonl','metadata.json','cache_checks.jsonl','gpu-run.log']:
  p=r/name

@@ -1,5 +1,5 @@
 import pathlib,json,os
-r=pathlib.Path('/content/c125/results')
+r=pathlib.Path('/content/fewshot/results')
 p=r/'predictions.jsonl'
 lines=p.read_text().splitlines() if p.exists() else []
 print('Rows:',len(lines))
