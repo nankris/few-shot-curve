@@ -1,0 +1,85 @@
+{
+  "source": "demonstration-presentation/results/predictions.jsonl",
+  "source_sha256": "edbe164dfa73fa4c155d8e815a9cbf1112d4fc995148965270ca21b24e8b004d",
+  "plan_sha256": "9a14bc5544e311cac9d35939b6130810c0ea972428d6d63bd00a118e5584d0fd",
+  "n_predictions": 3120,
+  "n_pairs": 1440,
+  "bootstrap_seed": 20261026,
+  "bootstrap_replicates": 10000,
+  "panels": [
+    {
+      "omitted_set": 1,
+      "n_items": 240,
+      "n_sets": 5,
+      "estimate_pp": -10.416666666666668,
+      "ci95_pp": [
+        -15.916666666666668,
+        -5.333333333333334
+      ]
+    },
+    {
+      "omitted_set": 2,
+      "n_items": 240,
+      "n_sets": 5,
+      "estimate_pp": -7.75,
+      "ci95_pp": [
+        -14.333333333333334,
+        -1.7500000000000002
+      ]
+    },
+    {
+      "omitted_set": 3,
+      "n_items": 240,
+      "n_sets": 5,
+      "estimate_pp": -9.166666666666666,
+      "ci95_pp": [
+        -15.5,
+        -2.833333333333333
+      ]
+    },
+    {
+      "omitted_set": 4,
+      "n_items": 240,
+      "n_sets": 5,
+      "estimate_pp": -9.166666666666666,
+      "ci95_pp": [
+        -15.502083333333331,
+        -2.75
+      ]
+    },
+    {
+      "omitted_set": 5,
+      "n_items": 240,
+      "n_sets": 5,
+      "estimate_pp": -6.583333333333333,
+      "ci95_pp": [
+        -11.75,
+        -1.5
+      ]
+    },
+    {
+      "omitted_set": 6,
+      "n_items": 240,
+      "n_sets": 5,
+      "estimate_pp": -7.75,
+      "ci95_pp": [
+        -14.499999999999998,
+        -1.6666666666666667
+      ]
+    }
+  ],
+  "robust_to_single_set_removal": true,
+  "estimate_range_pp": [
+    -10.416666666666668,
+    -6.583333333333333
+  ],
+  "upper_endpoint_range_pp": [
+    -5.333333333333334,
+    -1.5
+  ],
+  "compute": {
+    "wall_seconds": 6.053194742009509,
+    "cpu_seconds": 6.0969280889999995,
+    "peak_rss_mib": 40.015625
+  }
+}

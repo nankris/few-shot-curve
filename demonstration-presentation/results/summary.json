@@ -1,0 +1,148 @@
+{
+  "n_items": 240,
+  "n_draws": 6,
+  "n_predictions": 3120,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261024,
+  "accuracy": {
+    "zero": {
+      "estimate_pp": 84.58333333333333,
+      "ci95_pp": [
+        80.0,
+        88.75
+      ],
+      "draw_accuracy_pp": [
+        84.58333333333333,
+        84.58333333333333,
+        84.58333333333333,
+        84.58333333333333,
+        84.58333333333333,
+        84.58333333333333
+      ]
+    },
+    "chat": {
+      "estimate_pp": 75.55555555555556,
+      "ci95_pp": [
+        71.18055555555556,
+        79.93055555555556
+      ],
+      "draw_accuracy_pp": [
+        76.25,
+        80.0,
+        73.75,
+        74.58333333333333,
+        74.58333333333333,
+        74.16666666666667
+      ]
+    },
+    "inline": {
+      "estimate_pp": 67.08333333333333,
+      "ci95_pp": [
+        60.69444444444444,
+        73.26388888888889
+      ],
+      "draw_accuracy_pp": [
+        77.5,
+        67.91666666666667,
+        68.75,
+        69.58333333333333,
+        56.666666666666664,
+        62.083333333333336
+      ]
+    }
+  },
+  "contrasts": {
+    "inline_minus_chat": {
+      "estimate_pp": -8.472222222222223,
+      "ci95_pp": [
+        -14.305555555555555,
+        -2.9166666666666665
+      ],
+      "draw_accuracy_pp": [
+        1.25,
+        -12.083333333333334,
+        -5.0,
+        -5.0,
+        -17.916666666666668,
+        -12.083333333333334
+      ]
+    },
+    "chat_minus_zero": {
+      "estimate_pp": -9.027777777777777,
+      "ci95_pp": [
+        -14.097222222222221,
+        -3.888888888888889
+      ],
+      "draw_accuracy_pp": [
+        -8.333333333333332,
+        -4.583333333333333,
+        -10.833333333333334,
+        -10.0,
+        -10.0,
+        -10.416666666666668
+      ],
+      "direction": "harm"
+    },
+    "inline_minus_zero": {
+      "estimate_pp": -17.5,
+      "ci95_pp": [
+        -24.72222222222222,
+        -10.416666666666668
+      ],
+      "draw_accuracy_pp": [
+        -7.083333333333333,
+        -16.666666666666664,
+        -15.833333333333332,
+        -15.0,
+        -27.916666666666668,
+        -22.5
+      ],
+      "direction": "harm"
+    }
+  },
+  "primary_verdict": "rejected_magnitude",
+  "class_shares": {
+    "zero": [
+      49,
+      62,
+      55,
+      74
+    ],
+    "chat": [
+      384,
+      345,
+      548,
+      163
+    ],
+    "inline": [
+      470,
+      340,
+      515,
+      115
+    ]
+  },
+  "precision_context": {
+    "zero": {
+      "n": 240,
+      "prediction_disagreements": 1,
+      "old_fp32_accuracy_pp": 85.0
+    },
+    "chat": {
+      "n": 1440,
+      "prediction_disagreements": 11,
+      "old_fp32_accuracy_pp": 75.90277777777777
+    }
+  },
+  "compute": {
+    "recorded_invocation_wall_seconds": 13504.228328227997,
+    "recorded_peak_rss_mb": 2949.953125,
+    "test_forward_seconds": 13549.844231843948,
+    "median_row_wall_seconds": 0.4206956624984741,
+    "max_row_wall_seconds": 10652.546885728836,
+    "rows_over_60_seconds": 6,
+    "rows_with_compute_footer": 2989,
+    "test_rows": 3120,
+    "timing_note": "Interrupted invocation has no footer; forward times cover all rows, invocation wall time and peak RSS are incomplete.",
+    "cu": 0
+  }
+}

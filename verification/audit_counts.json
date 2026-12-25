@@ -1,0 +1,10 @@
+{
+  "claims_checked": 82,
+  "numeric_mismatches": 0,
+  "numeric_fixes": 0,
+  "inventory_occurrences": 287,
+  "hashes": {
+    "Initial draft": "de3a72c9b014ab682d11aebe2ecf50159021ef15909fedc0e89be4b53f9afe59",
+    "Final draft": "f9caea15623048cd94ea8d1c1776571c2fe11bdaf89b328397f1a2fa4405f9d4"
+  }
+}

@@ -25,7 +25,7 @@ Run scripts/prepare.py, scripts/run.py, then scripts/analyze.py in a Python envi
 ## Resume and implementation notes
 The existing preregistration and frozen inputs were retained on resume. The first CPU attempt exited 137 while loading float32 weights, before predictions; `results/cpu-attempt.json` records this without claiming a confirmed OOM. An earlier L4 attempt also scored zero items because Transformers 5.19 returns a mapping from `apply_chat_template`; the scoring script now extracts its `input_ids`. The expired allocation was replaced using the same session name. These are execution repairs, with no change to prompts, test selection, hypotheses or decision thresholds. Saved logs include failed attempts.
 
-Validation: run `scripts/validate.py` after collecting all 3,900 rows. It checks unique item/condition coverage, truth labels, score argmax, exact text overlap, balanced inputs, and cached versus full-prompt predictions for the first item of each of 13 conditions. `scripts/colab_bootstrap.py`, `colab_start.py`, `colab_monitor.py` and `colab_collect.py` operate only on `/content/fewshot` in the `fewshot` session; upload the frozen inputs and scoring script before starting. Always download outputs and stop the `fewshot` session after the run.
+Validation: run `scripts/validate.py` after collecting all 3,900 rows. It checks unique item/condition coverage, truth labels, score argmax, exact text overlap, balanced inputs, and cached versus full-prompt predictions for the first item of each of 13 conditions. `scripts/colab_bootstrap.py`, `colab_start.py`, `colab_monitor.py` and `colab_collect.py` operate only on the `fewshot` Colab runtime folder in the `fewshot` session; upload the frozen inputs and scoring script before starting. Always download outputs and stop the `fewshot` session after the run.
 
 A numerical validation subsequently found a cached/full-prompt prediction mismatch in bfloat16 at k=2, draw 1 (maximum logit difference 0.75). All 1,500 predictions from that attempt were excluded and archived in `results/failed-cache-attempt/`. Final scoring reruns **all conditions** with full-prompt, no-cache forwards in bfloat16 on L4; `prefix_tokens=0` verifies this for every final row. Prefix caching is optional in the script (`--cache`) and was not used for the reported result. The original statement that caching does not change predictions was an intended equivalence that this validation rejected.
 
@@ -38,3 +38,12 @@ Use a Python environment with the pinned packages in `results/analysis_environme
 
 ## Follow-up: the prompt-layout re-test (22 Oct 2026)
 A fresh re-test with the prompt-layout bug fixed (biased vs corrected layout, 600 fresh items, 6 demo draws, two-way bootstrap CIs). Verdict INCONCLUSIVE: biased-layout 4-shot gain +12.2 pp [+6.3, +17.8]; corrected-layout 4-shot gain -11.0 pp [-14.7, -7.3]. See [prompt-layout-rerun/](prompt-layout-rerun/).
+
+## Controlled follow-up: demonstration presentation
+The [presentation ablation](demonstration-presentation/) holds the revised
+question, answer tokens, example articles and example order fixed while comparing
+chat turns with one-message demonstrations. It reruns every arm on the same
+240 articles at the same numerical precision. Its [frozen plan](PLAN.md) and raw
+outputs are preserved; this is a controlled subset follow-up, not a fresh-data
+replication. The earlier recipe comparison cannot by itself identify debiasing
+or an isolated layout mechanism.

@@ -1,5 +1,5 @@
 ╭───────────────────── Traceback (most recent call last) ──────────────────────╮
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
+│ tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
 │ ter_kernel_client/wsclient.py:1353 in _recv_reply                            │
 │                                                                              │
 │   1350 │   │   │   │   if channel == "control":                              │
@@ -12,7 +12,7 @@
 │   1355 │   │   │   │   msg = "Timeout waiting for reply"                     │
 │   1356 │   │   │   │   raise TimeoutError(msg) from e                        │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
+│ tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
 │ ter_kernel_client/wsclient.py:411 in get_msg                                 │
 │                                                                              │
 │    408 │   │   ------                                                        │
@@ -38,7 +38,7 @@ Empty
 The above exception was the direct cause of the following exception:
 
 ╭───────────────────── Traceback (most recent call last) ──────────────────────╮
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
+│ tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
 │ b_cli/commands/execution.py:227 in exec_command                              │
 │                                                                              │
 │   224 │   │   │   )                                                          │
@@ -49,7 +49,7 @@ The above exception was the direct cause of the following exception:
 │   229 │   try:                                                               │
 │   230 │   │   is_nb = file and file.endswith(".ipynb")                       │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
+│ tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
 │ b_cli/commands/execution.py:217 in exec_command                              │
 │                                                                              │
 │   214 │   )                                                                  │
@@ -62,7 +62,7 @@ The above exception was the direct cause of the following exception:
 │   219 │   │   )                                                              │
 │   220 │   except Exception as e:                                             │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
+│ tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
 │ b_cli/runtime.py:243 in execute_code                                         │
 │                                                                              │
 │   240 │   │   │   # execute_interactive returns the raw reply message        │
@@ -74,7 +74,7 @@ The above exception was the direct cause of the following exception:
 │   245 │   │   │   │   return []                                              │
 │   246 │   │   │   outputs = reply.get("outputs", [])                         │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
+│ tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
 │ ter_kernel_client/client.py:287 in execute                                   │
 │                                                                              │
 │   284 │   │   """                                                            │
@@ -85,7 +85,7 @@ The above exception was the direct cause of the following exception:
 │   289 │   │   │   silent=silent,                                             │
 │   290 │   │   │   store_history=store_history,                               │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
+│ tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
 │ ter_kernel_client/wsclient.py:1112 in execute_interactive                    │
 │                                                                              │
 │   1109 │   │   │   # output is done, get the reply                           │
@@ -96,7 +96,7 @@ The above exception was the direct cause of the following exception:
 │   1114 │   def is_alive(self) -> bool:                                       │
 │   1115 │   │   """Is the kernel process still running?"""                    │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
+│ tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
 │ ter_kernel_client/wsclient.py:1356 in _recv_reply                            │
 │                                                                              │
 │   1353 │   │   │   │   │   reply =                                           │

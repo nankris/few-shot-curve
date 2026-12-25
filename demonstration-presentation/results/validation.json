@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "rows": 3120,
+  "n_items": 240,
+  "class_counts": {
+    "2": 60,
+    "1": 60,
+    "0": 60,
+    "3": 60
+  },
+  "correct_counts": {
+    "zero": 203,
+    "chat_0": 183,
+    "inline_0": 186,
+    "chat_1": 192,
+    "inline_1": 163,
+    "chat_2": 177,
+    "inline_2": 165,
+    "chat_3": 179,
+    "inline_3": 167,
+    "chat_4": 179,
+    "inline_4": 136,
+    "chat_5": 178,
+    "inline_5": 149
+  },
+  "accuracy_pp": {
+    "zero": 84.58333333333333,
+    "chat": 75.55555555555556,
+    "inline": 67.08333333333333
+  },
+  "checks": [
+    "unique coverage",
+    "balanced sample",
+    "argmax",
+    "independent accuracy and contrasts",
+    "balanced demonstrations"
+  ]
+}

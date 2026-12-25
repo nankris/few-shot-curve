@@ -6,7 +6,12 @@ d=load(); assert len(d['test'])==600 and len(d['dev'])==80 and len(d['draws'])==
 for group,n in [(d['test'],150),(d['dev'],20)]+[(x,1) for x in d['draws']]:
     assert [sum(x['label']==c for x in group) for c in range(4)]==[n]*4
     assert len({x['dataset_index'] for x in group})==len(group)
-for p,h in d['sources'].items(): assert sha(p)==h, 'Exclusion source changed'
+def resolve_source(p):
+    p=Path(p)
+    if p.is_absolute(): return p
+    if p.parts[0]=='..' and len(p.parts)>1 and p.parts[1]=='eval-noise-two-points': return OTHER.joinpath(*p.parts[2:])
+    return ROOT.parent/p
+for p,h in d['sources'].items(): assert sha(resolve_source(p))==h, 'Exclusion source changed'
 pools=[json.loads((OTHER/p).read_text()) for p in ['results/pool.json','results/fresh-disjoint-sets/pool.json']]
 used={x['dataset_index'] for p in pools for x in p}; assert not used&{x['dataset_index'] for x in d['test']}
 old=[norm(x['text']) for x in json.loads((ROOT.parent/'results/inputs.json').read_text())['test']]

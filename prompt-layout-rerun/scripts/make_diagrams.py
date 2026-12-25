@@ -1,4 +1,4 @@
-import os, sys; sys.path.insert(0, os.environ.get("EXCALIDRAW_TOOLS", "/workspace/tig-tools"))
+import os, sys; sys.path.insert(0, os.environ.get("EXCALIDRAW_TOOLS", ""))
 from excalidraw_gen import Diagram
 # (a) pipeline
 d=Diagram()
