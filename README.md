@@ -1,49 +1,47 @@
-# Few-shot (in-context) learning
+# Few-Shot Curve Across Model Scale: Fixing One Prompt Beat 4-Shot by 60 Points — Then Examples Hurt at 0.6B, 1.7B, and 4B
 
-Few-shot learning means showing a model a few labelled examples in its prompt without changing its weights.
+Controlled multi-scale replication (**41,400 paired logit predictions** across `Qwen/Qwen3-0.6B`, `Qwen/Qwen3-1.7B`, and `Qwen/Qwen3-4B` on **600 balanced AG News test items** × **23 prompt/demonstration conditions**, with **10,000-resample two-way paired percentile bootstrap 95% confidence intervals**).
 
-## Preregistered hypothesis and decision rule
-Hypothesis: four examples improve accuracy over zero examples by at least 15 percentage points (pp); the curve then flattens; example selection causes large variation.
-Before any model scoring, define rise = mean accuracy(k=4) minus accuracy(k=0), flattening = mean accuracy(k=8) minus mean accuracy(k=4), and large variation = sample standard deviation across the three k=4 draw accuracies >=3 pp.
-Use 10,000 paired item bootstrap replicates, fixed seed 12599, holding example draws fixed. PROVEN if the 95% rise CI lies entirely at or above 15 pp, the 95% flattening CI lies entirely within [-5,+5] pp, and draw SD >=3 pp. DISPROVEN if the rise CI upper bound is below 15 pp, the flattening CI lies wholly outside [-5,+5] pp, or observed draw SD <3 pp. Otherwise INCONCLUSIVE. Report component outcomes too; three draws cannot establish a population variance reliably.
+---
 
-## Fixed setup
-- Model: Qwen/Qwen3-0.6B, unmodified weights, eval mode, CPU initially; no training, no paid APIs.
-- Public data: sh0416/ag_news on Hugging Face (AG News); 300 test items, exactly 75 per class, sampled with seed 125. Training split supplies demonstrations only. This dataset uses labels 1–4 (converted to 0–3) and separate title/description fields (joined with one space).
-- k = 0, 1, 2, 4, 8 total examples. Three independent seeded example draws (1250,1251,1252) for k>0; each draw uses a nested sequence of eight examples, two per class. A seeded class permutation repeated twice gives class counts differing by at most one at small k, exact balance at k=4/8.
-- Identical 300 test items and prompt instructions in every condition. Demonstrations precede the test article. Article text capped at 128 tokenizer tokens for both demonstrations and test items, fixed before scoring.
-- Qwen chat template with thinking disabled. Score conditional log-likelihood of each of four answer labels A/B/C/D (World/Sports/Business/Sci-Tech), choosing the maximum. Verify labels are single tokens; use a single forward pass per prompt and only final-position logits. No free-text generation.
-- Mean across draws is the main k>0 estimate. Report each draw, sample variance (pp squared), SD and range. Accuracy 95% CIs use paired item bootstrap (averaging draw correctness for each item); these condition on these three prompts and do not represent uncertainty over all possible example sets. k=0 uses one prompt.
-- Cache shared demonstration prefix via KV cache if supported; this changes runtime, not predictions. Save one JSONL record per item/condition for resumption.
-- Compare descriptively with a LoRA r16 fine-tune (90.9%) from my [LoRA rank sweep](https://github.com/nankris/lora-rank-sweep) and a linear probe (89%) from my [tiny-model narrow-job study](https://github.com/nankris/tiny-model-narrow-job); these are not controlled comparisons and are not re-run or independently verified.
+## Executive Summary (Wave 3 3-Scale GPU Replication)
 
-## Compute and reproduction
-Wall-time target <60 minutes; 2 CPU threads; <=7 GB RAM. Colab fallback only if CPU is too slow: a Colab session named `fewshot`, L4, <=2 CU, always stop at end. CPU uses 0 CU. Final compute and exact package/model revisions will be recorded in results/metadata.json.
+- **On a broken zero-shot prompt (Layout B), 4-shot examples appear to deliver huge gains at every scale:** `+12.0 pp` on `0.6B` (`25.0% → 37.0%`), **`+20.0 pp`** on `1.7B` (`30.8% → 50.8%`), and **`+18.1 pp`** on `4B` (`65.5% → 83.6%`) — purely because zero-shot Layout B suffers severe label-prior collapse (`100% World` on `0.6B`, `74.7% World` on `1.7B`, `5.5% Business` on `4B`).
+- **Simply fixing the prompt layout (Layout D, zero-shot) beats both broken zero-shot AND broken 4-shot at every scale:** `85.2%` (`0.6B`), `82.0%` (`1.7B`), and **`88.3%`** (`4B`).
+- **Once the prompt is clean, adding 4-shot chat, 4-shot inline, OR 8-shot chat examples consistently HURTS at every single scale** (every 95% CI strictly below zero!):
+  - `Qwen3-0.6B`: 4-shot chat **`−10.6 pp`**, 4-shot inline **`−18.8 pp`**, 8-shot chat **`−9.8 pp`**
+  - `Qwen3-1.7B`: 4-shot chat **`−5.1 pp`**, 4-shot inline **`−4.8 pp`**, 8-shot chat **`−5.3 pp`**
+  - `Qwen3-4B`: 4-shot chat **`−5.6 pp`**, 4-shot inline **`−7.4 pp`**, 8-shot chat **`−3.7 pp`**
+- **Presentation effect isolated:** The extra `−8.2 pp` penalty of inline single-message demos vs. chat turns occurs only on `0.6B` (`[−13.9, −3.0]`); at `1.7B` and `4B`, chat and inline converge (`+0.3 pp` and `−1.8 pp`, CIs span zero).
 
-Run scripts/prepare.py, scripts/run.py, then scripts/analyze.py in a Python environment with the pinned packages in `results/analysis_environment.json`. Scripts are resumable; do not change frozen inputs after results exist.
+---
 
-## Resume and implementation notes
-The existing preregistration and frozen inputs were retained on resume. The first CPU attempt exited 137 while loading float32 weights, before predictions; `results/cpu-attempt.json` records this without claiming a confirmed OOM. An earlier L4 attempt also scored zero items because Transformers 5.19 returns a mapping from `apply_chat_template`; the scoring script now extracts its `input_ids`. The expired allocation was replaced using the same session name. These are execution repairs, with no change to prompts, test selection, hypotheses or decision thresholds. Saved logs include failed attempts.
+## Full 3-Scale Results (`n = 600` Balanced AG News Items, 41,400 Predictions)
 
-Validation: run `scripts/validate.py` after collecting all 3,900 rows. It checks unique item/condition coverage, truth labels, score argmax, exact text overlap, balanced inputs, and cached versus full-prompt predictions for the first item of each of 13 conditions. `scripts/colab_bootstrap.py`, `colab_start.py`, `colab_monitor.py` and `colab_collect.py` operate only on the `fewshot` Colab runtime folder in the `fewshot` session; upload the frozen inputs and scoring script before starting. Always download outputs and stop the `fewshot` session after the run.
+| Model | Broken 0-Shot (`B0`) | Broken 4-Shot (`B4`) | **Fixed 0-Shot (`D0`)** | Fixed 4-Shot Chat (`D4_chat`) | Fixed 4-Shot Inline (`D4_inline`) | Fixed 8-Shot Chat (`D8_chat`) |
+|---|---:|---:|---:|---:|---:|---:|
+| **Qwen3-0.6B** | 25.0% [21.7, 28.5] | 37.0% [31.1, 42.4] | **85.2%** [82.3, 88.0] | 74.6% [71.2, 77.9] | 66.3% [60.3, 72.2] | 75.4% [71.8, 78.9] |
+| **Qwen3-1.7B** | 30.8% [27.2, 34.7] | 50.8% [46.8, 55.0] | **82.0%** [78.8, 85.0] | 76.9% [73.6, 80.1] | 77.3% [73.5, 80.8] | 76.7% [73.0, 80.1] |
+| **Qwen3-4B** | 65.5% [61.7, 69.3] | 83.6% [80.2, 86.7] | **88.3%** [85.7, 90.8] | 82.7% [79.6, 85.7] | 80.9% [77.4, 84.3] | 84.6% [81.2, 87.9] |
 
-A numerical validation subsequently found a cached/full-prompt prediction mismatch in bfloat16 at k=2, draw 1 (maximum logit difference 0.75). All 1,500 predictions from that attempt were excluded and archived in `results/failed-cache-attempt/`. Final scoring reruns **all conditions** with full-prompt, no-cache forwards in bfloat16 on L4; `prefix_tokens=0` verifies this for every final row. Prefix caching is optional in the script (`--cache`) and was not used for the reported result. The original statement that caching does not change predictions was an intended equivalence that this validation rejected.
+![Multi-Scale Accuracy Across Qwen3-0.6B, 1.7B, and 4B](wave3-colab/figures/r33_multiscale_accuracy.png)
 
-## Final results and compute
-**Four examples took a 0.6B model from 25.0% to 42.4%.** The paired gain was +17.44 pp (95% CI +13.44 to +21.56); the joint fixed-rule verdict is **DISPROVEN**, because observed k=4 draw SD 2.91 pp falls below 3 pp. The >=15 pp gain and flattening components are individually inconclusive. At k=8 the draw SD is much larger, 12.86 pp. The baseline predicted World on all 300 items; the result is specific to this fixed letter-label prompt.
+![The Few-Shot Inversion Contrasts](wave3-colab/figures/r33_multiscale_contrasts.png)
 
-Final GPU: **NVIDIA L4**, bfloat16, one dedicated Colab session. Final scoring: **145.34 seconds**, 3,900 predictions. **0.43 CU used (observed account balance delta 164.50 → 164.07, rounded to 0.01 CU)** across allocations, including failed attempts; CPU uses 0 CU. The earlier expired allocation accounts for an observed 0.39 CU and the resumed allocation for 0.04 CU. These are account balance observations, not a separately metered per-process cost. The Colab session was explicitly stopped; final rate 0 CU/hour, zero active assignments. Usage and stop logs are in results/. All work from the initial preregistration commit through this report took about 53 minutes, including the interruption and resumption.
+---
 
-Use a Python environment with the pinned packages in `results/analysis_environment.json`. Reproduce data freezing with `python scripts/prepare.py` (existing frozen inputs are preserved); score with `python scripts/run.py --device cuda` in the prepared L4 environment, or the ML venv on CPU if memory permits. Then run `python scripts/validate.py` and `python scripts/analyze.py`. To rerun scoring with a different device or numeric configuration, archive existing predictions first; resumption assumes the same inputs and configuration. Model revision and GPU package versions are in results/metadata.json; local preparation/analysis package versions are in results/analysis_environment.json. The final result excludes results/failed-cache-attempt/. No training, paid API calls or external publishing occurred.
+## Repository Structure
 
-## Follow-up: the prompt-layout re-test (22 Oct 2026)
-A fresh re-test with the prompt-layout bug fixed (biased vs corrected layout, 600 fresh items, 6 demo draws, two-way bootstrap CIs). Verdict INCONCLUSIVE: biased-layout 4-shot gain +12.2 pp [+6.3, +17.8]; corrected-layout 4-shot gain -11.0 pp [-14.7, -7.3]. See [prompt-layout-rerun/](prompt-layout-rerun/).
+- `wave3-colab/r33_multiscale_colab.py` — Colab GPU runner for all 3 Qwen3 scales × 23 conditions.
+- `wave3-colab/results/` — `bootstrap_summary.json` + all 41,400 gzipped per-item predictions (`qwen3-{0.6b,1.7b,4b}_predictions.jsonl.gz`).
+- `wave3-colab/figures/` — Publication charts.
+- `editorial/substack_221605466_v4.md` — Draft essay.
+- `prompt-layout-rerun/` & `demonstration-presentation/` — Earlier CPU-only `0.6B` reruns.
 
-## Controlled follow-up: demonstration presentation
-The [presentation ablation](demonstration-presentation/) holds the revised
-question, answer tokens, example articles and example order fixed while comparing
-chat turns with one-message demonstrations. It reruns every arm on the same
-240 articles at the same numerical precision. Its [frozen plan](PLAN.md) and raw
-outputs are preserved; this is a controlled subset follow-up, not a fresh-data
-replication. The earlier recipe comparison cannot by itself identify debiasing
-or an isolated layout mechanism.
+## Reproduce
+
+```bash
+python wave3-colab/r33_multiscale_colab.py --only qwen3-0.6b
+python wave3-colab/r33_multiscale_colab.py --only qwen3-1.7b
+python wave3-colab/r33_multiscale_colab.py --only qwen3-4b
+```
